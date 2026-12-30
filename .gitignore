@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.csv.gz
+*.env
+.env*
+*.private.*
+inputs.json
+archives/
+results/
+*.nosync/

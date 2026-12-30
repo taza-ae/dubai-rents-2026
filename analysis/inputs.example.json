@@ -1,0 +1,16 @@
+{
+  "2026-11-23": "archives/2026-11-23",
+  "2026-12-01": "archives/2026-12-01",
+  "2026-12-11": "archives/2026-12-11",
+  "2026-12-22": "archives/2026-12-22",
+  "2026-12-24": "archives/2026-12-24",
+  "2026-12-29": "archives/2026-12-29",
+  "levels": "archives/levels.json",
+  "monthly_change": "archives/monthly_change.json",
+  "annual_change": "archives/annual_change.json",
+  "airport": "archives/airport.json",
+  "taxis": "archives/taxis.csv.gz",
+  "metro": "archives/metro.csv.gz",
+  "population": "archives/population.json",
+  "gdp": "archives/gdp.json"
+}

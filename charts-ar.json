@@ -1,0 +1,289 @@
+[
+  {
+    "id": "seasons",
+    "title": "تراجع الربيع وانتعاش الصيف",
+    "caption": "مقارنة بالأشهر نفسها من 2025، تراجع عدد عقود الإيجار الجديدة للشقق في دبي بمقدار 7,401 عقد من مارس إلى مايو 2026، ثم زاد بمقدار 7,440 عقداً من يونيو إلى أغسطس و8,203 عقود من سبتمبر إلى نوفمبر.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-seasons",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/seasons-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-seasons.csv",
+    "file": "graphics/seasons-ar.png",
+    "table": "graphics/plot-seasons.csv"
+  },
+  {
+    "id": "city",
+    "title": "العقود الجديدة ورحلات الأجرة وحركة مطار دبي الدولي مقارنة بالعام السابق",
+    "caption": "في أكتوبر 2026، ارتفع عدد عقود الإيجار الجديدة للشقق في دبي 14.7% وعدد رحلات مركبات الأجرة 2.7% مقارنة بأكتوبر من العام السابق. وظلّت حركة المسافرين عبر مطار دبي الدولي دون مستواها قبل عام بنسبة 24.0%.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي وهيئة الطرق والمواصلات ومؤسسة دبي للبيانات والإحصاء",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/469849",
+      "https://data.dubai/en/l/726710"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-city",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/city-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/city.csv",
+    "file": "graphics/city-ar.png",
+    "table": "data/city.csv"
+  },
+  {
+    "id": "growth",
+    "title": "النمو السنوي في مؤشّرَي دبي الرسميين لإيجارات الوحدات السكنية",
+    "caption": "في يوليو 2026، بلغ النمو السنوي في مؤشّرَي دبي الرسميين لإيجارات الوحدات السكنية 5.90% للعقود المجدّدة و5.87% للعقود الجديدة. وبحلول نوفمبر، اتّسع الفارق إلى 3.02 نقاط مئوية، مع ارتفاع إيجارات العقود المجدّدة 4.71% والجديدة 1.69%.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات مؤسسة دبي للبيانات والإحصاء",
+    "source_urls": [
+      "https://data.dubai/en/l/248985492"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-growth",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/growth-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/rent-indices.csv",
+    "file": "graphics/growth-ar.png",
+    "table": "data/rent-indices.csv"
+  },
+  {
+    "id": "renewal",
+    "title": "المجموعات التي كانت فيها العقود الجديدة أوفر",
+    "caption": "تمثّل كل نقطة شققاً تتساوى في عدد غرف النوم ضمن مشروع واحد في دبي. وكان وسيط الإيجار السنوي في العقود الجديدة أقلّ منه في العقود المجدّدة في 485 من أصل 790 مجموعة في خريف 2026. ومن بين 72 مجموعة كان فيها وسيط الإيجار أقلّ للعقود الجديدة في خريف 2025، ظلّ كذلك في 58 مجموعة بعد عام.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-renewal",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/renewal-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-renewal.csv",
+    "file": "graphics/renewal-ar.png",
+    "table": "graphics/plot-renewal.csv"
+  },
+  {
+    "id": "moving-areas",
+    "title": "فوارق الإيجار التي تجاوزت 5,000 درهم حسب المنطقة",
+    "caption": "في 41 من أصل 53 مجموعة في دبي مارينا، كان وسيط الإيجار السنوي في العقود الجديدة أقلّ منه في العقود المجدّدة بأكثر من 5,000 درهم في خريف 2026، مقابل مجموعة واحدة قبل عام. ولم يتجاوز الفارق هذا الحدّ في أيٍّ من مجموعات واحة دبي للسيليكون الـ37.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-moving-areas",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/moving-areas-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-moving-areas.csv",
+    "file": "graphics/moving-areas-ar.png",
+    "table": "graphics/plot-moving-areas.csv"
+  },
+  {
+    "id": "moving",
+    "title": "في كم مجموعة تجاوز فارق الإيجار السنوي كلفة الانتقال؟",
+    "caption": "في خريف 2026، كان وسيط الإيجار السنوي للعقود الجديدة أقلّ من نظيره للعقود المجدّدة بأكثر من 5,000 درهم في 238 من أصل 790 مجموعة في دبي، مقابل 22 مجموعة قبل عام. وبلغ الفارق 5,000 درهم بالضبط في 43 مجموعة أخرى.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-moving",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/moving-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/moving.csv",
+    "file": "graphics/moving-ar.png",
+    "table": "data/moving.csv"
+  },
+  {
+    "id": "areas",
+    "title": "إيجار العقد الجديد مطروحاً منه إيجار التجديد حسب المنطقة",
+    "caption": "في دبي مارينا، كان وسيط الإيجار في العقود الجديدة أقلّ منه في العقود المجدّدة في 45 من أصل 53 مجموعة في خريف 2026. وبلغ وسيط الفوارق السنوية الـ53 8,000 درهم لمصلحة العقود الجديدة. وتضمّ كل مجموعة شققاً تتساوى في عدد غرف النوم ضمن مشروع واحد.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-areas",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/areas-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/areas.csv",
+    "file": "graphics/areas-ar.png",
+    "table": "data/areas.csv"
+  },
+  {
+    "id": "mix",
+    "title": "الإيجارات السنوية لشقق الغرفة الواحدة بعد توحيد أوزان المشاريع",
+    "caption": "بين 14,153 عقداً لشقق بغرفة نوم واحدة في 374 مشروعاً في دبي في خريف 2026، زاد وسيط إيجار العقود الجديدة على نظيره للعقود المجدّدة بمقدار 2,000 درهم. وعند توحيد أوزان المشاريع في العيّنتين، أصبح أقلّ منه بمقدار 3,500 درهم.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-mix",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/mix-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/project-mix.csv",
+    "file": "graphics/mix-ar.png",
+    "table": "data/project-mix.csv"
+  },
+  {
+    "id": "concentration",
+    "title": "التغيّر في عدد العقود الجديدة من خريف 2025 إلى خريف 2026",
+    "caption": "استأثرت أربع مناطق في دبي بما مجموعه 4,270 عقداً من أصل 8,203 عقود إيجار جديدة إضافية للشقق في خريف 2026. وفي نوفمبر، زاد عدد العقود الجديدة في المناطق الأربع بمقدار 944 عقداً على أساس سنوي، فيما تراجع في بقية دبي بمقدار 228 عقداً.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-concentration",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/concentration-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-concentration.csv",
+    "file": "graphics/concentration-ar.png",
+    "table": "graphics/plot-concentration.csv"
+  },
+  {
+    "id": "record",
+    "title": "عقود الإيجار الجديدة للشقق شهرياً من يناير 2019 إلى نوفمبر 2026",
+    "caption": "سجّلت دبي 25,065 عقد إيجار جديداً للشقق في سبتمبر 2026 و25,134 عقداً في أكتوبر. وفي سائر الأشهر من يناير 2019 إلى نوفمبر 2026، لم يتجاوز العدد 25,000 عقد شهرياً.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-record",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/record-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/monthly.csv",
+    "file": "graphics/record-ar.png",
+    "table": "data/monthly.csv"
+  },
+  {
+    "id": "april",
+    "title": "عقود الإيجار الجديدة والمشاريع المنجزة في 2026",
+    "caption": "أحصت دائرة الأراضي والأملاك في دبي إنجاز 30 مشروعاً من مختلف أنواع العقارات في أبريل 2026، وهي أعلى حصيلة شهرية من يناير إلى نوفمبر. وسجّل أبريل أيضاً أدنى عدد من عقود الإيجار الجديدة للشقق، بواقع 11,320 عقداً. وقد يبدأ سريان العقد بعد أشهر من إنجاز المشروع.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/467654"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-april",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/april-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-april.csv",
+    "file": "graphics/april-ar.png",
+    "table": "graphics/plot-april.csv"
+  },
+  {
+    "id": "supply",
+    "title": "عقود الخريف الجديدة المرتبطة بمشاريع أُنجزت في العام نفسه",
+    "caption": "في خريف 2026، تمكّن فريق Taza من ربط 4,825 عقد إيجار جديداً لشقق في دبي بمشاريع أُنجزت في وقت سابق من العام نفسه أو يوم بدء سريان العقد، مقابل 2,512 عقداً قبل عام. والتغطية جزئية في العامين.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/467654"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-supply",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/supply-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-supply.csv",
+    "file": "graphics/supply-ar.png",
+    "table": "graphics/plot-supply.csv"
+  },
+  {
+    "id": "residents",
+    "title": "الزيادة التقديرية في عدد السكان منذ ديسمبر السابق",
+    "caption": "زاد العدد التقديري لسكان دبي المقيمين بمقدار 229,723 نسمة في الأشهر التسعة الأولى من 2026، مقابل 222,800 نسمة في الفترة نفسها من 2025. وتشمل الأرقام أثر المواليد والوفيات والهجرة.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى تقديرات «سكان دبي الآن»",
+    "source_urls": [
+      "https://data.dubai/en/population-now",
+      "https://data.dubai/en/l/1904428"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-residents",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/residents-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/residents.csv",
+    "file": "graphics/residents-ar.png",
+    "table": "data/residents.csv"
+  },
+  {
+    "id": "quarters",
+    "title": "التغيّر السنوي في عقود الإيجار وحركة النقل حسب الربع",
+    "caption": "ارتفع عدد عقود إيجار الشقق في دبي، بما فيها العقود المجدّدة، بنسبة 4.6% على أساس سنوي في الربع الثالث من 2026 بعد تراجع 3.8% في الربع الثاني. وفي الربع الثالث، انخفض عدد مرات الدخول إلى محطات المترو 7.5% على أساس سنوي، وعدد المسافرين القادمين والمغادرين عبر مطار دبي الدولي 22.1%.",
+    "credit": "أعدّه فريق Taza Research استناداً إلى بيانات دائرة الأراضي والأملاك في دبي ومؤسسة دبي للبيانات والإحصاء",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/726514",
+      "https://data.dubai/en/l/726710"
+    ],
+    "language": "ar",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ar/#chart-quarters",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/quarters-ar.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/city-quarters.csv",
+    "file": "graphics/quarters-ar.png",
+    "table": "data/city-quarters.csv"
+  }
+]

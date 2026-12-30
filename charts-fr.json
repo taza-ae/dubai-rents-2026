@@ -1,0 +1,289 @@
+[
+  {
+    "id": "seasons",
+    "title": "Le recul du printemps et le rebond de l’été",
+    "caption": "Par rapport aux mêmes mois de 2025, Dubaï a enregistré 7 401 nouveaux baux d’appartements de moins de mars à mai 2026, puis 7 440 de plus de juin à août et 8 203 de plus de septembre à novembre.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-seasons",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/seasons-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-seasons.csv",
+    "file": "graphics/seasons-fr.png",
+    "table": "graphics/plot-seasons.csv"
+  },
+  {
+    "id": "city",
+    "title": "Nouveaux baux, taxis et trafic à DXB sur un an",
+    "caption": "En octobre 2026, le nombre de nouveaux baux d’appartements a augmenté de 14,7 % sur un an à Dubaï et celui des courses de taxi de 2,7 %. Le trafic de passagers à l’aéroport international de Dubaï affichait encore un recul de 24,0 %.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department, de la RTA et du Dubai Data and Statistics Establishment",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/469849",
+      "https://data.dubai/en/l/726710"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-city",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/city-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/city.csv",
+    "file": "graphics/city-fr.png",
+    "table": "data/city.csv"
+  },
+  {
+    "id": "growth",
+    "title": "Évolution annuelle des indices officiels des loyers résidentiels à Dubaï",
+    "caption": "En juillet 2026, les indices officiels des loyers des logements à Dubaï affichaient une hausse annuelle de 5,90 % pour les renouvellements et de 5,87 % pour les nouveaux baux. En novembre, l’écart s’était creusé à 3,02 points de pourcentage, avec une hausse de 4,71 % pour les renouvellements et de 1,69 % pour les nouveaux baux.",
+    "credit": "Taza Research, d’après les données du Dubai Data and Statistics Establishment",
+    "source_urls": [
+      "https://data.dubai/en/l/248985492"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-growth",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/growth-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/rent-indices.csv",
+    "file": "graphics/growth-fr.png",
+    "table": "data/rent-indices.csv"
+  },
+  {
+    "id": "renewal",
+    "title": "Groupes où le loyer médian est plus bas pour les nouveaux baux",
+    "caption": "Chaque point représente des appartements ayant le même nombre de chambres au sein d’un même projet à Dubaï. À l’automne 2026, le loyer annuel médian des nouveaux baux était inférieur à celui des renouvellements dans 485 des 790 groupes. Sur les 72 groupes où c’était le cas à l’automne 2025, 58 présentaient encore cet avantage un an plus tard.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-renewal",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/renewal-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-renewal.csv",
+    "file": "graphics/renewal-fr.png",
+    "table": "graphics/plot-renewal.csv"
+  },
+  {
+    "id": "moving-areas",
+    "title": "Écarts supérieurs à 5 000 AED par quartier",
+    "caption": "Dans 41 des 53 groupes de Dubai Marina, le loyer annuel médian des nouveaux baux était inférieur de plus de 5 000 AED à celui des renouvellements à l’automne 2026, contre un seul groupe un an plus tôt. Aucun des 37 groupes de Dubai Silicon Oasis ne dépassait ce seuil.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-moving-areas",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/moving-areas-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-moving-areas.csv",
+    "file": "graphics/moving-areas-fr.png",
+    "table": "graphics/plot-moving-areas.csv"
+  },
+  {
+    "id": "moving",
+    "title": "Quand l’écart de loyer annuel dépassait-il les frais de déménagement ?",
+    "caption": "À l’automne 2026, le loyer annuel médian des nouveaux baux était inférieur de plus de 5 000 AED à celui des renouvellements dans 238 des 790 groupes étudiés à Dubaï, contre 22 un an auparavant. Dans 43 autres groupes, l’écart était exactement de 5 000 AED.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-moving",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/moving-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/moving.csv",
+    "file": "graphics/moving-fr.png",
+    "table": "data/moving.csv"
+  },
+  {
+    "id": "areas",
+    "title": "Écart de loyer par quartier (nouveau bail − renouvellement)",
+    "caption": "À Dubai Marina, le loyer médian des nouveaux baux était inférieur à celui des renouvellements dans 45 groupes sur 53 à l’automne 2026. La médiane des 53 écarts annuels s’établissait à 8 000 AED en faveur des nouveaux baux. Chaque groupe réunit des appartements ayant le même nombre de chambres au sein d’un même projet.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-areas",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/areas-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/areas.csv",
+    "file": "graphics/areas-fr.png",
+    "table": "data/areas.csv"
+  },
+  {
+    "id": "mix",
+    "title": "Loyers annuels des appartements d’une chambre à répartition des projets identique",
+    "caption": "Sur 14 153 baux d’appartements d’une chambre répartis entre 374 projets à Dubaï à l’automne 2026, le loyer médian des nouveaux baux dépassait de 2 000 AED celui des renouvellements. À répartition identique des projets, il lui était inférieur de 3 500 AED.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-mix",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/mix-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/project-mix.csv",
+    "file": "graphics/mix-fr.png",
+    "table": "data/project-mix.csv"
+  },
+  {
+    "id": "concentration",
+    "title": "Évolution des nouveaux baux entre les automnes 2025 et 2026",
+    "caption": "Quatre secteurs de Dubaï concentrent 4 270 des 8 203 nouveaux baux d’appartements supplémentaires de l’automne 2026. En novembre, ces quatre secteurs ont gagné 944 contrats sur un an et le reste de Dubaï en a perdu 228.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-concentration",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/concentration-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-concentration.csv",
+    "file": "graphics/concentration-fr.png",
+    "table": "graphics/plot-concentration.csv"
+  },
+  {
+    "id": "record",
+    "title": "Nouveaux baux d’appartements par mois de janvier 2019 à novembre 2026",
+    "caption": "Dubaï a enregistré 25 065 nouveaux baux d’appartements en septembre 2026 et 25 134 en octobre. Aucun autre mois de la série, de janvier 2019 à novembre 2026, n’a franchi le seuil de 25 000.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-record",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/record-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/monthly.csv",
+    "file": "graphics/record-fr.png",
+    "table": "data/monthly.csv"
+  },
+  {
+    "id": "april",
+    "title": "Nouveaux baux et projets achevés en 2026",
+    "caption": "En avril 2026, le Dubai Land Department a recensé 30 projets achevés, tous types de biens confondus, un sommet sur la période de janvier à novembre. Avril est aussi le mois qui a compté le moins de nouveaux baux d’appartements, avec 11 320 contrats. Un bail peut prendre effet plusieurs mois après l’achèvement du projet.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/467654"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-april",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/april-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-april.csv",
+    "file": "graphics/april-fr.png",
+    "table": "graphics/plot-april.csv"
+  },
+  {
+    "id": "supply",
+    "title": "Nouveaux baux de l’automne liés à des projets achevés la même année",
+    "caption": "À l’automne 2026, Taza a pu rattacher 4 825 nouveaux baux d’appartements à Dubaï à des projets achevés plus tôt dans l’année ou le jour où le bail prenait effet. Un an auparavant, ce chiffre était de 2 512. La couverture est partielle pour les deux années.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/467654"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-supply",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/supply-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/plot-supply.csv",
+    "file": "graphics/supply-fr.png",
+    "table": "graphics/plot-supply.csv"
+  },
+  {
+    "id": "residents",
+    "title": "Hausse estimée de la population depuis décembre de l’année précédente",
+    "caption": "Selon les estimations, Dubaï a gagné 229 723 habitants au cours des neuf premiers mois de 2026, contre 222 800 sur la même période de 2025. Ces chiffres tiennent compte des naissances, des décès et des migrations.",
+    "credit": "Taza Research, d’après les estimations de Dubai Population Now",
+    "source_urls": [
+      "https://data.dubai/en/population-now",
+      "https://data.dubai/en/l/1904428"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-residents",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/residents-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/residents.csv",
+    "file": "graphics/residents-fr.png",
+    "table": "data/residents.csv"
+  },
+  {
+    "id": "quarters",
+    "title": "Baux et transports par trimestre, évolution sur un an",
+    "caption": "À Dubaï, le nombre de baux d’appartements, renouvellements compris, a progressé de 4,6 % sur un an au troisième trimestre 2026 après un recul de 3,8 % au deuxième. Au troisième trimestre, les entrées dans le métro ont diminué de 7,5 % sur un an et le nombre de passagers à l’arrivée et au départ de l’aéroport international de Dubaï a baissé de 22,1 %.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department et du Dubai Data and Statistics Establishment",
+    "source_urls": [
+      "https://data.dubai/en/l/468586",
+      "https://data.dubai/en/l/726514",
+      "https://data.dubai/en/l/726710"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-quarters",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/quarters-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/city-quarters.csv",
+    "file": "graphics/quarters-fr.png",
+    "table": "data/city-quarters.csv"
+  }
+]

@@ -1,0 +1,1721 @@
+{
+  "title": "Dubai apartment leases in 2026 and the cost of moving",
+  "publisher": "Taza Research",
+  "edition": "2026-12-30",
+  "language": "en",
+  "url": "https://taza.ae/research/press/dubai-rents-2026/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "table_count": 43,
+  "encoding": "UTF-8",
+  "delimiter": ",",
+  "missing": "",
+  "tables": [
+    {
+      "id": "monthly",
+      "title": "95 months of new and renewed leases",
+      "observation": "month",
+      "file": "data/monthly.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/monthly.csv",
+      "rows": 95,
+      "columns": [
+        "month",
+        "new",
+        "renewals",
+        "new_rows_before_screen",
+        "renewal_rows_before_screen",
+        "all",
+        "same_month_last_year_pct",
+        "new_365_366_days",
+        "new_person",
+        "new_without_studios"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "2e870c3141aefa90d04bc43141d9e748bff9f330306c18f35bb22f3eb382469a"
+    },
+    {
+      "id": "autumn",
+      "title": "September to November counts in eight years",
+      "observation": "year",
+      "file": "data/autumn.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/autumn.csv",
+      "rows": 8,
+      "columns": [
+        "year",
+        "new",
+        "renewals",
+        "new_rows_before_screen",
+        "renewal_rows_before_screen",
+        "all"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "699c9d8daefe746facd77ad61191396cc16eaae814bc1360d09015545b187316"
+    },
+    {
+      "id": "segments",
+      "title": "Studio, tenant, geography and duration checks",
+      "observation": "year",
+      "file": "data/segments.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/segments.csv",
+      "rows": 8,
+      "columns": [
+        "year",
+        "new_sep",
+        "new_oct",
+        "new_nov",
+        "new_autumn",
+        "renew_sep",
+        "renew_oct",
+        "renew_nov",
+        "renew_autumn",
+        "all_autumn",
+        "new_person",
+        "new_other_or_unknown",
+        "new_studio",
+        "new_without_studios",
+        "new_365_366_days",
+        "new_365_366_days_without_studios",
+        "new_330_400_days",
+        "new_112_common_areas",
+        "new_before_price_area_filters",
+        "new_al_mararr",
+        "new_business_bay",
+        "new_marsa_dubai",
+        "new_excluding_top3"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "973a0b6c2d288052f11de61f6f4b7c7377c743f90a1cd4ec08428a0596ad1d90"
+    },
+    {
+      "id": "seasons",
+      "title": "New leases in four calendar windows",
+      "observation": "period",
+      "file": "data/seasons.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/seasons.csv",
+      "rows": 4,
+      "columns": [
+        "period",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "change_new",
+        "pct_2026_vs_2025"
+      ],
+      "script": "analysis/seasonal.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "4567667a6b297d983d8a633baaeef24c06798c3b24a32444bbd5529d882be874"
+    },
+    {
+      "id": "seasonal-audit",
+      "title": "Seasonal totals by release and eligibility rule",
+      "observation": "release, period and sample",
+      "file": "data/seasonal-audit.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/seasonal-audit.csv",
+      "rows": 80,
+      "columns": [
+        "sample",
+        "release_date",
+        "period",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "change_new",
+        "pct_2026_vs_2025"
+      ],
+      "script": "analysis/seasonal.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "22a60e0977724378681d276ca6d0950834713a35048aecafb934dcd4591c5ba2"
+    },
+    {
+      "id": "vintage-months",
+      "title": "Changes in the set of contracts in each month",
+      "observation": "release, month and contract type",
+      "file": "data/vintage-months.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/vintage-months.csv",
+      "rows": 72,
+      "columns": [
+        "snapshot",
+        "month",
+        "type",
+        "count",
+        "added_to_cell",
+        "left_cell",
+        "net_change"
+      ],
+      "script": "analysis/revisions.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "c52f0d6061d2ef61dc681635f628b0f41498fd2a9b4550b9b34e910b34275d7b"
+    },
+    {
+      "id": "vintage-autumn",
+      "title": "Both autumns as seen in each release",
+      "observation": "release",
+      "file": "data/vintage-autumn.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/vintage-autumn.csv",
+      "rows": 6,
+      "columns": [
+        "snapshot",
+        "new25",
+        "renew25",
+        "total25",
+        "new26",
+        "renew26",
+        "total26",
+        "new_delta",
+        "renewal_delta",
+        "combined_delta",
+        "matched_groups",
+        "cheaper25",
+        "median_gap25_aed",
+        "cheaper26",
+        "median_gap26_aed"
+      ],
+      "script": "analysis/revisions.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "a902529f5d445b302a1c0d4471ce8d9d9efe0881c3cbadf6a9c430fdefe465f7"
+    },
+    {
+      "id": "revisions-public",
+      "title": "2026 autumn totals at each of six observations",
+      "observation": "release",
+      "file": "data/revisions-public.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/revisions-public.csv",
+      "rows": 6,
+      "columns": [
+        "snapshot_date",
+        "november_calendar_ended",
+        "new_sep",
+        "new_oct",
+        "new_nov",
+        "new_autumn",
+        "renew_sep",
+        "renew_oct",
+        "renew_nov",
+        "renew_autumn",
+        "all_autumn"
+      ],
+      "script": "analysis/context_tables.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "afbb7bc22e0c60ac520146725eb225e9351ae94d8dc93dde91664b981b395c83"
+    },
+    {
+      "id": "autumn-checks",
+      "title": "Record tests after geography and repeated-term exclusions",
+      "observation": "release, period and filter",
+      "file": "data/autumn-checks.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/autumn-checks.csv",
+      "rows": 80,
+      "columns": [
+        "release",
+        "period",
+        "sample",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "change",
+        "pct_change",
+        "previous_high",
+        "above_previous_high"
+      ],
+      "script": "analysis/autumn_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "082a6d1d6095fa4012eb0b10088b10e9600444cc57b47a775112152699fec115"
+    },
+    {
+      "id": "district-breadth",
+      "title": "Gains and losses across administrative areas",
+      "observation": "autumn and minimum volume",
+      "file": "data/district-breadth.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/district-breadth.csv",
+      "rows": 35,
+      "columns": [
+        "year",
+        "sample",
+        "minimum_new",
+        "areas",
+        "up",
+        "down",
+        "flat",
+        "pct_up",
+        "new_before",
+        "new_now",
+        "net",
+        "pct_change",
+        "median_change_pct",
+        "gains",
+        "losses",
+        "up_all_months",
+        "up_new_down_renew",
+        "up_new_down_combined",
+        "up_new_09",
+        "up_new_10",
+        "up_new_11",
+        "up_new_sep_oct",
+        "up_new_nonstudio",
+        "up_new_studio",
+        "up_new_person",
+        "up_new_365_366",
+        "up_new_nonstudio_365_366",
+        "up_new_nonstudio_person_365_366",
+        "up_renew",
+        "up_combined"
+      ],
+      "script": "analysis/seasonal.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "2d36f2834ad66cd54d0430d9990358d01ad8b6208a88d7d40b6db9db70aca2d8"
+    },
+    {
+      "id": "districts-100",
+      "title": "77 DLD areas with at least 100 new starts in both autumns",
+      "observation": "DLD area",
+      "file": "data/districts-100.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/districts-100.csv",
+      "rows": 77,
+      "columns": [
+        "area_id",
+        "area",
+        "new_2025",
+        "new_2026",
+        "net",
+        "pct_change",
+        "delta_renew",
+        "delta_combined",
+        "delta_new_09",
+        "delta_new_10",
+        "delta_new_11",
+        "renew_2025",
+        "renew_2026",
+        "combined_2025",
+        "combined_2026"
+      ],
+      "script": "analysis/seasonal.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "707dc865c19c53cbb7b897c1d725789313911bbbe6a03fa8e8c510cb34102db0"
+    },
+    {
+      "id": "repeated-values",
+      "title": "Recurring combinations of area, size and rent",
+      "observation": "period and exclusion",
+      "file": "data/repeated-values.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/repeated-values.csv",
+      "rows": 32,
+      "columns": [
+        "exclude",
+        "period",
+        "excluded_2025",
+        "remaining_2025",
+        "excluded_2026",
+        "remaining_2026",
+        "change",
+        "pct_change"
+      ],
+      "script": "analysis/seasonal.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "856c7241b3a66f5fb78e4bd5e64d7274d3682dba86e068dc339268007cac1d53"
+    },
+    {
+      "id": "areas",
+      "title": "15 neighbourhoods in the matched rent sample",
+      "observation": "Taza neighbourhood",
+      "file": "data/areas.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/areas.csv",
+      "rows": 15,
+      "columns": [
+        "area",
+        "url",
+        "groups",
+        "projects",
+        "cheaper25",
+        "cheaper26",
+        "gap25",
+        "gap26",
+        "flipped_down",
+        "flipped_up",
+        "count25",
+        "count26"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "1d5a4f9729ee0e28ac9242429c2b754b19b9afbe69508ca2f44a891c530603b6"
+    },
+    {
+      "id": "bedrooms",
+      "title": "Typical gaps by number of bedrooms",
+      "observation": "bedroom category",
+      "file": "data/bedrooms.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/bedrooms.csv",
+      "rows": 4,
+      "columns": [
+        "beds",
+        "groups",
+        "projects",
+        "cheaper25",
+        "cheaper26",
+        "gap25",
+        "gap26",
+        "flipped_down",
+        "flipped_up",
+        "count25",
+        "count26"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "833ef1f25b547fa59d5e26dbb4b9f94ee1c9378abbd0b547035fff1f33f6146b"
+    },
+    {
+      "id": "switches",
+      "title": "Groups switching between lower, equal and higher new rents",
+      "observation": "2025 rent comparison",
+      "file": "data/switches.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/switches.csv",
+      "rows": 3,
+      "columns": [
+        "new_vs_renewal_2025",
+        "lower_2026",
+        "tied_2026",
+        "higher_2026"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "8b1a605ee49b8ae179fda04435dcb9e31a1407a160b31923e6a48e2495305ba9"
+    },
+    {
+      "id": "sensitivity",
+      "title": "Matched group thresholds with and without November",
+      "observation": "period and minimum volume",
+      "file": "data/sensitivity.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/sensitivity.csv",
+      "rows": 6,
+      "columns": [
+        "minimum",
+        "november",
+        "groups",
+        "projects",
+        "cheaper25",
+        "cheaper26",
+        "gap25",
+        "gap26",
+        "flipped_down",
+        "flipped_up",
+        "count25",
+        "count26",
+        "cheaper_psf25",
+        "cheaper_psf26"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "2ebc6614d63f959730673d6929b26e485d01bc9c95403c2625a3fa51571dca29"
+    },
+    {
+      "id": "moving",
+      "title": "Rent gaps exceeding hypothetical costs",
+      "observation": "neighbourhood and year",
+      "file": "data/moving.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/moving.csv",
+      "rows": 32,
+      "columns": [
+        "area",
+        "year",
+        "groups",
+        "projects",
+        "median_gap_new_less_renew_aed",
+        "equal_5000",
+        "positive_under_5000",
+        "over_0",
+        "over_1000",
+        "over_2000",
+        "over_2500",
+        "over_3000",
+        "over_4000",
+        "over_5000",
+        "over_6000",
+        "over_7500",
+        "over_8000",
+        "over_10000",
+        "over_12000",
+        "over_15000",
+        "over_20000"
+      ],
+      "script": "analysis/matched_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "59ad4ff4f67bb40e582bf72daabbfab35a9f1e1721f7515fa40eb1dbac17405c"
+    },
+    {
+      "id": "size",
+      "title": "Sensitivity to differences in median area",
+      "observation": "area tolerance and year",
+      "file": "data/size.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/size.csv",
+      "rows": 12,
+      "columns": [
+        "max_size_difference_pct",
+        "year",
+        "groups",
+        "projects",
+        "cheaper",
+        "cheaper_psf",
+        "over_5000",
+        "median_gap"
+      ],
+      "script": "analysis/matched_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "8315a7c16bcfc96abc9784e9d1efab3315c23b5c9b985b592990f39f2ec8f896"
+    },
+    {
+      "id": "medians",
+      "title": "Observed and reweighted medians for city and matched samples",
+      "observation": "sample, year and weighting rule",
+      "file": "data/medians.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/medians.csv",
+      "rows": 14,
+      "columns": [
+        "scope",
+        "sample",
+        "year",
+        "groups",
+        "projects",
+        "new_n",
+        "renewal_n",
+        "observed_new_sqft",
+        "observed_renewal_sqft",
+        "mix",
+        "gap_aed",
+        "new_aed",
+        "new_below_pct",
+        "new_through_pct",
+        "renewal_aed",
+        "renewal_below_pct",
+        "renewal_through_pct",
+        "median_group_gap_aed",
+        "lower",
+        "tied",
+        "higher"
+      ],
+      "script": "analysis/lease_mix.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "dcfa95c1694a98fb5b89ae0691d03073ca4c519d6ba88ead27351be94e2f958d"
+    },
+    {
+      "id": "composition",
+      "title": "How the two contract types divide between price groups",
+      "observation": "sample, year and contract type",
+      "file": "data/composition.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/composition.csv",
+      "rows": 8,
+      "columns": [
+        "sample",
+        "year",
+        "kind",
+        "pooled_2025_median_aed",
+        "groups",
+        "groups_above_2025_median",
+        "contracts",
+        "contracts_in_higher_groups",
+        "share_pct"
+      ],
+      "script": "analysis/lease_mix.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "d122fb725ee04c78e803b9fdfbc08e8a184a258b1df43e4208babf3d7c252f5d"
+    },
+    {
+      "id": "subgroups",
+      "title": "Annual rents by bedroom count and neighbourhood",
+      "observation": "sample, year and weighting rule",
+      "file": "data/subgroups.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/subgroups.csv",
+      "rows": 190,
+      "columns": [
+        "scope",
+        "sample",
+        "year",
+        "groups",
+        "projects",
+        "new_n",
+        "renewal_n",
+        "observed_new_sqft",
+        "observed_renewal_sqft",
+        "mix",
+        "gap_aed",
+        "new_aed",
+        "new_below_pct",
+        "new_through_pct",
+        "renewal_aed",
+        "renewal_below_pct",
+        "renewal_through_pct",
+        "median_group_gap_aed",
+        "lower",
+        "tied",
+        "higher"
+      ],
+      "script": "analysis/lease_mix.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "0940e99e5bf3e9a6fae9e56586f00a420c0e54f7216304bc236287cf29709ef7"
+    },
+    {
+      "id": "omit_project",
+      "title": "Range after excluding one project at a time",
+      "observation": "year and weighting rule",
+      "file": "data/omit_project.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/omit_project.csv",
+      "rows": 10,
+      "columns": [
+        "year",
+        "mix",
+        "projects_tested",
+        "smallest_gap_aed",
+        "largest_gap_aed",
+        "negative",
+        "zero",
+        "positive"
+      ],
+      "script": "analysis/lease_mix.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "2f75c5c4a969260a5d03195a13369c4d3afeb2016569fdc1034b32f3632f9a93"
+    },
+    {
+      "id": "project-mix",
+      "title": "Raw and standardised annual rents",
+      "observation": "category and year",
+      "file": "data/project-mix.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/project-mix.csv",
+      "rows": 10,
+      "columns": [
+        "category",
+        "year",
+        "groups",
+        "reference_contracts",
+        "renewal_count",
+        "renewal_pooled_median_aed",
+        "renewal_fixed_median_aed",
+        "new_count",
+        "new_pooled_median_aed",
+        "new_fixed_median_aed",
+        "pooled_gap_aed",
+        "fixed_gap_aed"
+      ],
+      "script": "analysis/matched_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "08392863a6154440ddfc7edddc33ad0caf7a29a4a266223648e37238e7feef21"
+    },
+    {
+      "id": "one-bedroom-checks",
+      "title": "Eight tests of one-bedroom eligibility",
+      "observation": "scenario",
+      "file": "data/one-bedroom-checks.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/one-bedroom-checks.csv",
+      "rows": 8,
+      "columns": [
+        "scenario",
+        "projects",
+        "cells",
+        "n25_new",
+        "n25_renew",
+        "n26_new",
+        "n26_renew",
+        "pooled25_new",
+        "pooled25_renew",
+        "pooled26_new",
+        "pooled26_renew",
+        "fixed25_new",
+        "fixed25_renew",
+        "fixed26_new",
+        "fixed26_renew",
+        "pooled_gap25",
+        "pooled_gap26",
+        "fixed_gap25",
+        "fixed_gap26"
+      ],
+      "script": "analysis/matched_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "a5a625f7f3dafd4f9db162780661500f4f1a8efaa554a06133472c94287c6cb4"
+    },
+    {
+      "id": "one-bedroom-coverage",
+      "title": "One-bedroom coverage before and after matching",
+      "observation": "year and contract type",
+      "file": "data/one-bedroom-coverage.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/one-bedroom-coverage.csv",
+      "rows": 4,
+      "columns": [
+        "group",
+        "all_screened",
+        "project_number",
+        "matched"
+      ],
+      "script": "analysis/one_bedroom.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "ff2a2faaced15035bb81c85d82e2f6dff3c8dd169fd7bde78ef777d9a5edf219"
+    },
+    {
+      "id": "one-bedroom-weights",
+      "title": "Eight common project distributions",
+      "observation": "weighting rule",
+      "file": "data/one-bedroom-weights.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/one-bedroom-weights.csv",
+      "rows": 8,
+      "columns": [
+        "reference",
+        "new25",
+        "renew25",
+        "new26",
+        "renew26",
+        "gap25",
+        "gap26"
+      ],
+      "script": "analysis/one_bedroom.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "76e3d18d60814bb0fb82f640767259432d7c78aee4e5382886efb2e6a44829e3"
+    },
+    {
+      "id": "completed-projects",
+      "title": "Number of registered project completions",
+      "observation": "month of year",
+      "file": "data/completed-projects.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/completed-projects.csv",
+      "rows": 11,
+      "columns": [
+        "month",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/467654"
+      ],
+      "sha256": "19991ee92426ceaf69895929b35bfaa9449ebf0fb48b460a1e716f8819a197db"
+    },
+    {
+      "id": "completion-link",
+      "title": "New autumn contracts linked to completed projects",
+      "observation": "year",
+      "file": "data/completion-link.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/completion-link.csv",
+      "rows": 3,
+      "columns": [
+        "year",
+        "new_contracts",
+        "has_project_number",
+        "linked_project_and_area",
+        "linked_to_project_completed_that_year_by_start_date",
+        "distinct_projects",
+        "exact_arabic_name_also_matches"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/467654"
+      ],
+      "sha256": "0cb5c29532134be7b816490c82f197c93dc5d64976b093b6d1c57ce35604bc7e"
+    },
+    {
+      "id": "project-timing",
+      "title": "Autumn contracts by month of project completion",
+      "observation": "year and completion month",
+      "file": "data/project-timing.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/project-timing.csv",
+      "rows": 33,
+      "columns": [
+        "year",
+        "completion_month",
+        "completed_projects",
+        "projects_with_new_autumn_leases",
+        "new_autumn_leases"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/467654"
+      ],
+      "sha256": "05c975c7be92c72e3e5baa81bfcf1f4d13cdffaa65e14881dc2713b9cc6bf38a"
+    },
+    {
+      "id": "partition",
+      "title": "Breakdown of new contracts by completion timing",
+      "observation": "year",
+      "file": "data/partition.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/partition.csv",
+      "rows": 3,
+      "columns": [
+        "year",
+        "all_starts",
+        "completed_jan_aug",
+        "completed_sep_nov_by_start",
+        "completed_prior_years",
+        "linked_without_prior_completion",
+        "unmatched"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/467654"
+      ],
+      "sha256": "155bdcedaab5d5c9eed473754f57419f3b7ee7989321761d60ceded88d6024d8"
+    },
+    {
+      "id": "contract-values",
+      "title": "Face value and annual amount in AED",
+      "observation": "year, window, duration and type",
+      "file": "data/contract-values.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/contract-values.csv",
+      "rows": 36,
+      "columns": [
+        "year",
+        "period",
+        "term_days",
+        "type",
+        "contracts",
+        "annual_rent_aed",
+        "contract_value_aed",
+        "missing_value"
+      ],
+      "script": "analysis/reproduce.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "9bbb94f92900c60479d011c3dbee5ddd00b1e948e9b15f9caa3272932b968086"
+    },
+    {
+      "id": "lease-values",
+      "title": "Contribution of volume and average amounts to value changes",
+      "observation": "window, duration and type",
+      "file": "data/lease-values.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/lease-values.csv",
+      "rows": 24,
+      "columns": [
+        "period",
+        "term_days",
+        "type",
+        "n_2025",
+        "face_aed_2025",
+        "mean_face_aed_2025",
+        "annual_aed_2025",
+        "mean_annual_aed_2025",
+        "n_2026",
+        "face_aed_2026",
+        "mean_face_aed_2026",
+        "annual_aed_2026",
+        "mean_annual_aed_2026",
+        "n_change_pct",
+        "face_change_pct",
+        "mean_face_change_pct",
+        "face_change_aed",
+        "face_count_effect_aed",
+        "face_mean_effect_aed",
+        "annual_change_pct",
+        "mean_annual_change_pct",
+        "annual_change_aed",
+        "annual_count_effect_aed",
+        "annual_mean_effect_aed"
+      ],
+      "script": "analysis/lease_values.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "becdcb82ebb4db6a245762f16ecf4893cabe1bbc3816ab3461e0e36de3a2c044"
+    },
+    {
+      "id": "indices",
+      "title": "Annual rent and sale price indices excluding off-plan sales",
+      "observation": "month",
+      "file": "data/indices.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/indices.csv",
+      "rows": 35,
+      "columns": [
+        "month",
+        "price_index",
+        "price_observations",
+        "new_index",
+        "new_observations",
+        "renew_index",
+        "renew_observations"
+      ],
+      "script": "analysis/merge_indices.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/470061"
+      ],
+      "sha256": "40f28b2c822f5179e23c89a0333ea04df48218a0542d929864d6679e9844afab"
+    },
+    {
+      "id": "first-21-days",
+      "title": "Constant day-of-month window including early December",
+      "observation": "month",
+      "file": "data/first-21-days.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/first-21-days.csv",
+      "rows": 36,
+      "columns": [
+        "month",
+        "price_index",
+        "price_observations",
+        "new_index",
+        "new_observations",
+        "renew_index",
+        "renew_observations"
+      ],
+      "script": "analysis/merge_indices.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/470061"
+      ],
+      "sha256": "81f27f0eb814ecf66c11c324f92e637982314305ea988b203691aced77c063ff"
+    },
+    {
+      "id": "comparisons",
+      "title": "Price changes between comparable windows",
+      "observation": "series and comparison window",
+      "file": "data/comparisons.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/comparisons.csv",
+      "rows": 30,
+      "columns": [
+        "series",
+        "period",
+        "from",
+        "to",
+        "pct_change",
+        "earlier_observations",
+        "later_observations"
+      ],
+      "script": "analysis/merge_indices.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/470061"
+      ],
+      "sha256": "03ad7c20801c197f41bc06edb6e561c8057329d21968f5a86ea01915bbcfac25"
+    },
+    {
+      "id": "rent-indices",
+      "title": "Official changes alongside the Taza rent model",
+      "observation": "month",
+      "file": "data/rent-indices.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/rent-indices.csv",
+      "rows": 23,
+      "columns": [
+        "month",
+        "ddse_new_level",
+        "ddse_new_mom_pct",
+        "ddse_new_yoy_pct",
+        "taza_new_yoy_pct",
+        "ddse_renew_level",
+        "ddse_renew_mom_pct",
+        "ddse_renew_yoy_pct",
+        "taza_renew_yoy_pct",
+        "ddse_yoy_new_less_renew_pp"
+      ],
+      "script": "analysis/merge_indices.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/250159075",
+        "https://data.dubai/en/l/250124720",
+        "https://data.dubai/en/l/248985492"
+      ],
+      "sha256": "61ad3b3904d502b0b041749ea4cfc41df561f5b574447fd714cd31fae85104c9"
+    },
+    {
+      "id": "rent-checks",
+      "title": "Three rental model specifications",
+      "observation": "month, contract type and model",
+      "file": "data/rent-checks.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/rent-checks.csv",
+      "rows": 138,
+      "columns": [
+        "month",
+        "type",
+        "specification",
+        "screened_count",
+        "identifiable_count",
+        "used_count",
+        "prior_year_used_count",
+        "mom_pct",
+        "yoy_pct"
+      ],
+      "script": "analysis/rent_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586"
+      ],
+      "sha256": "46242b5d44b8eee232c62c40fe592babcdc0572b029159406420314ae1c61e06"
+    },
+    {
+      "id": "sale-checks",
+      "title": "Sales screens and partial-month checks",
+      "observation": "month, day limit and model",
+      "file": "data/sale-checks.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/sale-checks.csv",
+      "rows": 429,
+      "columns": [
+        "specification",
+        "day_limit",
+        "month",
+        "eligible",
+        "project_number",
+        "hospitality",
+        "missing_name_and_id",
+        "used_count",
+        "price_index"
+      ],
+      "script": "analysis/sale_checks.py",
+      "source_urls": [
+        "https://data.dubai/en/l/470061"
+      ],
+      "sha256": "17c1aa2087279c6719813b86e9dd24988e4f575010870409c28682366bc1f7c9"
+    },
+    {
+      "id": "city",
+      "title": "Apartment lease starts, taxis and Dubai International",
+      "observation": "month",
+      "file": "data/city.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/city.csv",
+      "rows": 22,
+      "columns": [
+        "month",
+        "new_leases",
+        "taxi_trips",
+        "dxb_passenger_movements",
+        "new_leases_yoy_pct",
+        "taxi_trips_yoy_pct",
+        "dxb_passenger_movements_yoy_pct",
+        "taxi_report_date",
+        "taxi_fleet",
+        "taxi_check"
+      ],
+      "script": "analysis/context_tables.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/469849",
+        "https://data.dubai/en/l/726710"
+      ],
+      "sha256": "ae41a704128dca9bf9e9f8119a8fb416f2164faafa1b90d4cd60a434a79c1636"
+    },
+    {
+      "id": "city-quarters",
+      "title": "Year-on-year changes in housing and transport",
+      "observation": "quarter and series",
+      "file": "data/city-quarters.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/city-quarters.csv",
+      "rows": 10,
+      "columns": [
+        "series",
+        "quarter",
+        "value_2025",
+        "value_2026",
+        "change",
+        "yoy_pct"
+      ],
+      "script": "analysis/city_quarters.py",
+      "source_urls": [
+        "https://data.dubai/en/l/468586",
+        "https://data.dubai/en/l/726710",
+        "https://data.dubai/en/l/726514"
+      ],
+      "sha256": "c37172c54eac7d8e6a120309867c3e215e4e7217ec4efd53e603435fc85d9aed"
+    },
+    {
+      "id": "metro-stations",
+      "title": "Station entries in Q2 and Q3",
+      "observation": "metro station",
+      "file": "data/metro-stations.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/metro-stations.csv",
+      "rows": 53,
+      "columns": [
+        "station",
+        "q2_2025",
+        "q2_2026",
+        "q2_yoy_pct",
+        "q3_2025",
+        "q3_2026",
+        "q3_yoy_pct",
+        "yoy_improved",
+        "q3_below_2025"
+      ],
+      "script": "analysis/metro.py",
+      "source_urls": [
+        "https://data.dubai/en/l/726514"
+      ],
+      "sha256": "fd587e86dbd1396d2dd213e0f242bb18bb6d6b94f5fb504128f4cf952d2efa7a"
+    },
+    {
+      "id": "quarterly-output",
+      "title": "Real GDP and selected sectors in millions of AED",
+      "observation": "measure and period",
+      "file": "data/quarterly-output.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/quarterly-output.csv",
+      "rows": 18,
+      "columns": [
+        "measure",
+        "period",
+        "aed_million_2025",
+        "aed_million_2026",
+        "yoy_pct"
+      ],
+      "script": "analysis/economic_output.py",
+      "source_urls": [
+        "https://data.dubai/en/l/726117"
+      ],
+      "sha256": "eea1b8e0376663aef31d2ae6f879ff9d16cbc8c8e97c52747d7bb7d50857d153"
+    },
+    {
+      "id": "residents",
+      "title": "End-of-day resident population estimates",
+      "observation": "observation date",
+      "file": "data/residents.csv",
+      "url": "https://taza.ae/research/press/dubai-rents-2026/residents.csv",
+      "rows": 15,
+      "columns": [
+        "date",
+        "resident_estimate",
+        "change_since_dec_2025",
+        "same_date_previous_year_change"
+      ],
+      "script": "analysis/context_tables.py",
+      "source_urls": [
+        "https://data.dubai/en/population-now",
+        "https://data.dubai/en/l/1904428"
+      ],
+      "sha256": "4936a28556cce571a9d5703d1b561e7850c3a5c5c4b8c2582f3fb42f81346f2b"
+    }
+  ],
+  "findings": [
+    {
+      "id": "new-mar-may",
+      "measure": "New apartment leases",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "seasons",
+      "observations": [
+        {
+          "start": "2025-03-01",
+          "end": "2025-05-31",
+          "where": {
+            "period": "Mar-May"
+          },
+          "field": "2025",
+          "value": 45029
+        },
+        {
+          "start": "2026-03-01",
+          "end": "2026-05-31",
+          "where": {
+            "period": "Mar-May"
+          },
+          "field": "2026",
+          "value": 37628
+        }
+      ],
+      "change": -7401,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-seasons"
+    },
+    {
+      "id": "new-jun-aug",
+      "measure": "New apartment leases",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "seasons",
+      "observations": [
+        {
+          "start": "2025-06-01",
+          "end": "2025-08-31",
+          "where": {
+            "period": "Jun-Aug"
+          },
+          "field": "2025",
+          "value": 48413
+        },
+        {
+          "start": "2026-06-01",
+          "end": "2026-08-31",
+          "where": {
+            "period": "Jun-Aug"
+          },
+          "field": "2026",
+          "value": 55853
+        }
+      ],
+      "change": 7440,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-seasons"
+    },
+    {
+      "id": "autumn-new",
+      "measure": "New apartment leases",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "autumn",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "year": "2025"
+          },
+          "field": "new",
+          "value": 62514
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "year": "2026"
+          },
+          "field": "new",
+          "value": 70717
+        }
+      ],
+      "change": 8203,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#story"
+    },
+    {
+      "id": "autumn-renewals",
+      "measure": "Apartment lease renewals",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "autumn",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "year": "2025"
+          },
+          "field": "renewals",
+          "value": 88433
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "year": "2026"
+          },
+          "field": "renewals",
+          "value": 78531
+        }
+      ],
+      "change": -9902,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#story"
+    },
+    {
+      "id": "autumn-all",
+      "measure": "New and renewed apartment leases combined",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "autumn",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "year": "2025"
+          },
+          "field": "all",
+          "value": 150947
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "year": "2026"
+          },
+          "field": "all",
+          "value": 149248
+        }
+      ],
+      "change": -1699,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#story"
+    },
+    {
+      "id": "november-new",
+      "measure": "New apartment leases",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "monthly",
+      "observations": [
+        {
+          "start": "2025-11-01",
+          "end": "2025-11-30",
+          "where": {
+            "month": "2025-11"
+          },
+          "field": "new",
+          "value": 19802
+        },
+        {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "where": {
+            "month": "2026-11"
+          },
+          "field": "new",
+          "value": 20518
+        }
+      ],
+      "change": 716,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-concentration"
+    },
+    {
+      "id": "gap-over_0",
+      "measure": "Groups with a lower new rent",
+      "geography": "Dubai",
+      "unit": "groups",
+      "table": "moving",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "area": "All",
+            "year": "2025"
+          },
+          "field": "over_0",
+          "value": 72
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "area": "All",
+            "year": "2026"
+          },
+          "field": "over_0",
+          "value": 485
+        }
+      ],
+      "change": 413,
+      "interpretation": "Annual medians within the same project and bedroom count. Each group counts once. The rents cover different flats.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#switches",
+      "groups_compared": 790
+    },
+    {
+      "id": "gap-over_5000",
+      "measure": "Groups with new rent more than AED 5,000 below renewal rent",
+      "geography": "Dubai",
+      "unit": "groups",
+      "table": "moving",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "area": "All",
+            "year": "2025"
+          },
+          "field": "over_5000",
+          "value": 22
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "area": "All",
+            "year": "2026"
+          },
+          "field": "over_5000",
+          "value": 238
+        }
+      ],
+      "change": 216,
+      "interpretation": "Annual medians within the same project and bedroom count. Each group counts once. The rents cover different flats.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-moving",
+      "groups_compared": 790
+    },
+    {
+      "id": "marina-gap",
+      "measure": "Median annual rent gap",
+      "geography": "Dubai Marina",
+      "unit": "AED per year",
+      "table": "moving",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "area": "Dubai Marina",
+            "year": "2025"
+          },
+          "field": "median_gap_new_less_renew_aed",
+          "value": 7500
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "area": "Dubai Marina",
+            "year": "2026"
+          },
+          "field": "median_gap_new_less_renew_aed",
+          "value": -8000
+        }
+      ],
+      "change": -15500,
+      "interpretation": "Median across groups of median new rent minus median renewal rent. A negative value favours a new lease. Moving costs are excluded.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#compare",
+      "groups_compared": 53
+    },
+    {
+      "id": "city-new",
+      "measure": "Median annual rent on new leases",
+      "geography": "Dubai",
+      "unit": "AED per year",
+      "table": "medians",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "scope": "city",
+            "sample": "All screened",
+            "year": "2025",
+            "mix": "observed"
+          },
+          "field": "new_aed",
+          "value": 70000
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "scope": "city",
+            "sample": "All screened",
+            "year": "2026",
+            "mix": "observed"
+          },
+          "field": "new_aed",
+          "value": 66000
+        }
+      ],
+      "change": -4000,
+      "interpretation": "The mix of properties differs between contract types and years. This is an unadjusted median.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#rent-levels"
+    },
+    {
+      "id": "city-renewal",
+      "measure": "Median annual rent on renewals",
+      "geography": "Dubai",
+      "unit": "AED per year",
+      "table": "medians",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "scope": "city",
+            "sample": "All screened",
+            "year": "2025",
+            "mix": "observed"
+          },
+          "field": "renewal_aed",
+          "value": 58000
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "scope": "city",
+            "sample": "All screened",
+            "year": "2026",
+            "mix": "observed"
+          },
+          "field": "renewal_aed",
+          "value": 60000
+        }
+      ],
+      "change": 2000,
+      "interpretation": "The mix of properties differs between contract types and years. This is an unadjusted median.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#rent-levels"
+    },
+    {
+      "id": "recent-projects",
+      "measure": "New autumn leases linked to projects completed that year",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "completion-link",
+      "observations": [
+        {
+          "start": "2025-09-01",
+          "end": "2025-11-30",
+          "where": {
+            "year": "2025"
+          },
+          "field": "linked_to_project_completed_that_year_by_start_date",
+          "value": 2512
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-11-30",
+          "where": {
+            "year": "2026"
+          },
+          "field": "linked_to_project_completed_that_year_by_start_date",
+          "value": 4825
+        }
+      ],
+      "change": 2313,
+      "interpretation": "Completion on or before the lease start. The project match covers about half of new leases. A project can include several buildings.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-supply"
+    },
+    {
+      "id": "q2-combined",
+      "measure": "New and renewed apartment leases combined",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "combined"
+          },
+          "field": "value_2025",
+          "value": 116741
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "combined"
+          },
+          "field": "value_2026",
+          "value": 112272
+        }
+      ],
+      "change": -4469,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    },
+    {
+      "id": "q2-metro_entries",
+      "measure": "Dubai Metro station entries",
+      "geography": "Dubai",
+      "unit": "entries",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "metro_entries"
+          },
+          "field": "value_2025",
+          "value": 70616681
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "metro_entries"
+          },
+          "field": "value_2026",
+          "value": 62115161
+        }
+      ],
+      "change": -8501520,
+      "interpretation": "One person can enter more than once.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    },
+    {
+      "id": "q2-dxb_movements",
+      "measure": "Dubai International passenger movements",
+      "geography": "Dubai",
+      "unit": "passenger movements",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "dxb_movements"
+          },
+          "field": "value_2025",
+          "value": 22524315
+        },
+        {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "where": {
+            "quarter": "Q2",
+            "series": "dxb_movements"
+          },
+          "field": "value_2026",
+          "value": 12966274
+        }
+      ],
+      "change": -9558041,
+      "interpretation": "Arrivals plus departures. One traveller can be counted more than once.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    },
+    {
+      "id": "q3-combined",
+      "measure": "New and renewed apartment leases combined",
+      "geography": "Dubai",
+      "unit": "contracts",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "combined"
+          },
+          "field": "value_2025",
+          "value": 139386
+        },
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "combined"
+          },
+          "field": "value_2026",
+          "value": 145768
+        }
+      ],
+      "change": 6382,
+      "interpretation": "Screened Ejari records for flats and studios. Counted by start date. The register can be revised.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    },
+    {
+      "id": "q3-metro_entries",
+      "measure": "Dubai Metro station entries",
+      "geography": "Dubai",
+      "unit": "entries",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "metro_entries"
+          },
+          "field": "value_2025",
+          "value": 69437239
+        },
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "metro_entries"
+          },
+          "field": "value_2026",
+          "value": 64201394
+        }
+      ],
+      "change": -5235845,
+      "interpretation": "One person can enter more than once.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    },
+    {
+      "id": "q3-dxb_movements",
+      "measure": "Dubai International passenger movements",
+      "geography": "Dubai",
+      "unit": "passenger movements",
+      "table": "city-quarters",
+      "observations": [
+        {
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "dxb_movements"
+          },
+          "field": "value_2025",
+          "value": 24175741
+        },
+        {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "where": {
+            "quarter": "Q3",
+            "series": "dxb_movements"
+          },
+          "field": "value_2026",
+          "value": 18827847
+        }
+      ],
+      "change": -5347894,
+      "interpretation": "Arrivals plus departures. One traveller can be counted more than once.",
+      "citation": "https://taza.ae/research/press/dubai-rents-2026/#chart-quarters"
+    }
+  ]
+}

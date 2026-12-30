@@ -1,0 +1,9 @@
+sample,year,kind,pooled_2025_median_aed,groups,groups_above_2025_median,contracts,contracts_in_higher_groups,share_pct
+All matched,2025,new,70000.0,790,430,18289,9436,51.5939
+All matched,2025,renewal,70000.0,790,430,14703,7243,49.2621
+All matched,2026,new,70000.0,790,430,19000,10022,52.7474
+All matched,2026,renewal,70000.0,790,430,12314,5932,48.1728
+One bedroom,2025,new,75600.0,374,184,8399,4329,51.5419
+One bedroom,2025,renewal,75600.0,374,184,6833,3141,45.9681
+One bedroom,2026,new,75600.0,374,184,8512,4622,54.2998
+One bedroom,2026,renewal,75600.0,374,184,5641,2538,44.9920

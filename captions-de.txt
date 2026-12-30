@@ -1,0 +1,111 @@
+01  Der Rückstand im Frühjahr und die Erholung im Sommer
+Gegenüber den gleichen Monaten 2025 verzeichnete Dubai von März bis Mai 2026 insgesamt 7.401 neue Wohnungsmietverträge weniger, von Juni bis August 7.440 mehr und von September bis November 8.203 mehr.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-seasons
+https://creativecommons.org/licenses/by/4.0/
+graphics/seasons-de.png
+graphics/plot-seasons.csv
+
+02  Neuverträge, Taxifahrten und Fluggäste am DXB im Vorjahresvergleich
+Im Oktober 2026 verzeichnete Dubai 14,7 % mehr neue Wohnungsmietverträge und 2,7 % mehr Taxifahrten als im Vorjahr. Die Zahl der ankommenden und abfliegenden Passagiere am Flughafen Dubai International lag noch 24,0 % unter dem Vorjahreswert.
+Taza Research auf Basis von Daten des Dubai Land Department, der RTA und der Dubai Data and Statistics Establishment · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-city
+https://creativecommons.org/licenses/by/4.0/
+graphics/city-de.png
+data/city.csv
+
+03  Dubais amtliche Mietindizes für Wohnungen im Vorjahresvergleich
+Im Juli 2026 stiegen Dubais amtliche Mietindizes für Wohnungen gegenüber dem Vorjahr bei Verlängerungen um 5,90 % und bei Neuverträgen um 5,87 %. Bis November wuchs der Abstand auf 3,02 Prozentpunkte. Die Mieten stiegen bei Verlängerungen um 4,71 % und bei Neuverträgen um 1,69 %.
+Taza Research auf Basis von Daten der Dubai Data and Statistics Establishment · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-growth
+https://creativecommons.org/licenses/by/4.0/
+graphics/growth-de.png
+data/rent-indices.csv
+
+04  Gruppen mit günstigeren Neuverträgen
+Jeder Punkt steht für Wohnungen mit gleicher Schlafzimmerzahl in einem Projekt in Dubai. Im Herbst 2026 lag der Median der Jahresmiete bei Neuverträgen in 485 von 790 Gruppen unter dem bei Verlängerungen. Von den 72 Gruppen, in denen Neuverträge schon im Herbst 2025 günstiger waren, traf dies ein Jahr später noch auf 58 zu.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-renewal
+https://creativecommons.org/licenses/by/4.0/
+graphics/renewal-de.png
+graphics/plot-renewal.csv
+
+05  Mietdifferenzen über 5.000 AED nach Gebiet
+In Dubai Marina lag der Median der Jahresmiete bei Neuverträgen im Herbst 2026 in 41 von 53 Gruppen um mehr als 5.000 AED unter dem bei Verlängerungen. Ein Jahr zuvor traf das auf eine Gruppe zu. In Dubai Silicon Oasis überschritt keine der 37 Gruppen diese Schwelle.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-moving-areas
+https://creativecommons.org/licenses/by/4.0/
+graphics/moving-areas-de.png
+graphics/plot-moving-areas.csv
+
+06  Wie oft überstieg der jährliche Mietvorteil die Umzugskosten?
+Im Herbst 2026 lag der Median der Jahresmiete bei Neuverträgen in 238 von 790 Gruppen in Dubai um mehr als 5.000 AED unter dem bei Verlängerungen. Ein Jahr zuvor traf das auf 22 Gruppen zu. In weiteren 43 Gruppen betrug der Abstand genau 5.000 AED.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-moving
+https://creativecommons.org/licenses/by/4.0/
+graphics/moving-de.png
+data/moving.csv
+
+07  Mietdifferenz je Viertel (Neuvertrag minus Verlängerung)
+In Dubai Marina lag der Mietmedian bei Neuverträgen im Herbst 2026 in 45 von 53 Gruppen unter dem bei Verlängerungen. Der Median der 53 jährlichen Differenzen ergab einen Vorteil von 8.000 AED für Neuverträge. Jede Gruppe umfasst Wohnungen mit gleicher Schlafzimmerzahl im selben Projekt.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-areas
+https://creativecommons.org/licenses/by/4.0/
+graphics/areas-de.png
+data/areas.csv
+
+08  Jahresmieten für Wohnungen mit einem Schlafzimmer bei einheitlicher Projektgewichtung
+Bei 14.153 Mietverträgen für Wohnungen mit einem Schlafzimmer in 374 Projekten in Dubai lag der Mietmedian im Herbst 2026 bei Neuverträgen um 2.000 AED über dem bei Verlängerungen. Bei gleicher Gewichtung der Projekte für beide Vertragsarten lag er um 3.500 AED darunter.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-mix
+https://creativecommons.org/licenses/by/4.0/
+graphics/mix-de.png
+data/project-mix.csv
+
+09  Veränderung der Zahl der Neuverträge vom Herbst 2025 zum Herbst 2026
+Auf vier Gebiete in Dubai entfielen im Herbst 2026 insgesamt 4.270 der 8.203 zusätzlichen neuen Wohnungsmietverträge. Im November verzeichneten die vier Gebiete zusammen 944 Verträge mehr als im Vorjahr, das übrige Dubai 228 weniger.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-concentration
+https://creativecommons.org/licenses/by/4.0/
+graphics/concentration-de.png
+graphics/plot-concentration.csv
+
+10  Neue Wohnungsmietverträge pro Monat von Januar 2019 bis November 2026
+In Dubai begannen im September 2026 insgesamt 25.065 neue Wohnungsmietverträge und im Oktober 25.134. In keinem anderen Monat der Zeitreihe von Januar 2019 bis November 2026 waren es mehr als 25.000.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-record
+https://creativecommons.org/licenses/by/4.0/
+graphics/record-de.png
+data/monthly.csv
+
+11  Neuverträge und fertiggestellte Projekte 2026
+Das Dubai Land Department verzeichnete im April 2026 über alle Immobilienarten hinweg 30 fertiggestellte Projekte, den höchsten Monatswert von Januar bis November. Zugleich liefen im April mit 11.320 die wenigsten neuen Wohnungsmietverträge an. Ein Mietvertrag kann Monate nach Fertigstellung beginnen.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-april
+https://creativecommons.org/licenses/by/4.0/
+graphics/april-de.png
+graphics/plot-april.csv
+
+12  Neuverträge im Herbst für Wohnungen in Projekten, die im selben Jahr fertig wurden
+Im Herbst 2026 konnte Taza in Dubai 4.825 neue Wohnungsmietverträge Projekten zuordnen, die im selben Jahr spätestens zum Mietbeginn fertiggestellt worden waren. Ein Jahr zuvor gelang dies bei 2.512 Verträgen. In beiden Jahren war die Zuordnung nur teilweise möglich.
+Taza Research auf Basis von Daten des Dubai Land Department · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-supply
+https://creativecommons.org/licenses/by/4.0/
+graphics/supply-de.png
+graphics/plot-supply.csv
+
+13  Geschätzter Bevölkerungszuwachs seit dem vorigen Dezember
+Dubais geschätzte Einwohnerzahl stieg in den ersten neun Monaten 2026 um 229.723, im gleichen Zeitraum 2025 um 222.800. In die Zahlen fließen Geburten, Sterbefälle sowie Zu- und Fortzüge ein.
+Taza Research auf Basis von Schätzungen von Dubai Population Now · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-residents
+https://creativecommons.org/licenses/by/4.0/
+graphics/residents-de.png
+data/residents.csv
+
+14  Mietverträge und Verkehr je Quartal im Vorjahresvergleich
+In Dubai stieg die Zahl der Wohnungsmietverträge einschließlich der Verlängerungen im dritten Quartal 2026 gegenüber dem Vorjahr um 4,6 %, nach einem Minus von 3,8 % im zweiten Quartal. Im dritten Quartal verzeichnete die Metro 7,5 % weniger Zutritte und der Flughafen Dubai International 22,1 % weniger ankommende und abfliegende Passagiere als im Vorjahr.
+Taza Research auf Basis von Daten des Dubai Land Department und der Dubai Data and Statistics Establishment · CC BY 4.0
+https://taza.ae/research/press/dubai-rents-2026/de/#chart-quarters
+https://creativecommons.org/licenses/by/4.0/
+graphics/quarters-de.png
+data/city-quarters.csv

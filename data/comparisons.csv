@@ -1,0 +1,31 @@
+series,period,from,to,pct_change,earlier_observations,later_observations
+price,full,Jun-Aug 2026,Sep-Nov 2026,0.981,7440,8167
+price,full,Jun-Aug 2025,Sep-Nov 2025,1.538,10509,11785
+price,full,Jun-Aug 2024,Sep-Nov 2024,2.282,10935,12250
+price,full,Dec 2025-Feb 2026,Sep-Nov 2026,-3.663,11089,8167
+price,full,Sep-Nov 2025,Sep-Nov 2026,-2.56,11785,8167
+price,full,Aug 2026,Nov 2026,1.071,2496,2762
+price,full,Oct 2026,Nov 2026,-0.365,2917,2762
+price,first 10 days,Nov 2026,Dec 2026,-1.098,881,626
+price,first 15 days,Nov 2026,Dec 2026,-1.98,1222,975
+price,first 21 days,Nov 2026,Dec 2026,-1.411,1920,1443
+new,full,Jun-Aug 2026,Sep-Nov 2026,1.308,27933,36424
+new,full,Jun-Aug 2025,Sep-Nov 2025,3.365,21814,30811
+new,full,Jun-Aug 2024,Sep-Nov 2024,3.316,19068,25840
+new,full,Dec 2025-Feb 2026,Sep-Nov 2026,-13.271,22842,36424
+new,full,Sep-Nov 2025,Sep-Nov 2026,-10.497,30811,36424
+new,full,Aug 2026,Nov 2026,2.939,11292,9788
+new,full,Oct 2026,Nov 2026,0.596,12992,9788
+new,first 10 days,Nov 2026,Dec 2026,-0.645,4768,3673
+new,first 15 days,Nov 2026,Dec 2026,-0.763,6330,4974
+new,first 21 days,Nov 2026,Dec 2026,-0.828,7877,6118
+renew,full,Jun-Aug 2026,Sep-Nov 2026,1.067,15866,17862
+renew,full,Jun-Aug 2025,Sep-Nov 2025,2.3,15915,19799
+renew,full,Jun-Aug 2024,Sep-Nov 2024,2.704,14040,17629
+renew,full,Dec 2025-Feb 2026,Sep-Nov 2026,-1.117,15416,17862
+renew,full,Sep-Nov 2025,Sep-Nov 2026,1.538,19799,17862
+renew,full,Aug 2026,Nov 2026,1.796,6091,5151
+renew,full,Oct 2026,Nov 2026,0.614,6162,5151
+renew,first 10 days,Nov 2026,Dec 2026,1.088,2547,1878
+renew,first 15 days,Nov 2026,Dec 2026,1.26,3367,2447
+renew,first 21 days,Nov 2026,Dec 2026,1.051,4163,2944
