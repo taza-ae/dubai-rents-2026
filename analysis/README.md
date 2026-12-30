@@ -107,7 +107,17 @@ python3 -B merge_indices.py results sale-checks.csv levels.csv.gz monthly-change
 
 Here results is the initial rental output from reproduce.py. The next three files after sale-checks.csv are the DDSE level, monthly change and annual change reports in that order. The optional check compares every field against the four published tables.
 
-## Rebuild all 43 published CSVs
+## Recreate the six-month series
+
+From the repository root, use Python 3.9 or later. The supplied monthly counts are sufficient for this step.
+
+```sh
+python3 -B analysis/rolling.py data/monthly.csv six-month-check.csv
+```
+
+The script checks that the months are consecutive and each total equals new leases plus renewals. The first window covers January through June 2019. The last covers June through November 2026. Use the row twelve positions earlier to calculate a change from the same months of the preceding year. The overlapping windows are descriptive comparisons and cannot be added together.
+
+## Rebuild all 44 published CSVs
 
 Use Python 3.9 or later. All scripts use the standard library and local files. The calculation reads archived inputs from your own storage. It does not download records or require a network connection. Do not commit the archives or local path settings. Keep them outside this checkout.
 
@@ -121,7 +131,7 @@ python3 -B -m unittest discover -v
 python3 -B rebuild.py /path/to/inputs.json /path/to/results --check ../data
 ```
 
-The one-command build runs sequentially by default. Add `--jobs 4` on a machine with enough memory for four concurrent scans. The results/data directory contains all 43 tables. The intermediate directory contains only aggregate calculations. With `--check`, the comparison starts after the final table has been written. It checks row order, column names, missing values and numeric equality without a tolerance for rounding differences. A later Data Dubai extract may give different results, even for completed months. When a historical extract is unavailable, the archived CSVs and the offline tests remain usable. The offline tests alone do not recreate the register.
+The one-command build runs sequentially by default. Add `--jobs 4` on a machine with enough memory for four concurrent scans. The results/data directory contains all 43 base tables and six-month.csv. The intermediate directory contains only aggregate calculations. With `--check`, the comparison starts after the final table has been written. It checks row order, column names, missing values and numeric equality without a tolerance for rounding differences. A later Data Dubai extract may give different results, even for completed months. When a historical extract is unavailable, the archived CSVs and the offline tests remain usable. The offline tests alone do not recreate the register.
 
 To compare an existing reconstruction, run `python3 -B compare_release.py /path/to/results/data ../data`. To run just the supplementary checks on the final Rent Contracts release, use `python3 -B matched_checks.py /path/to/rent-parts /path/to/new-folder`. This builds moving.csv, size.csv, project-mix.csv and one-bedroom-checks.csv.
 

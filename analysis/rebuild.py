@@ -1,4 +1,4 @@
-"""Rebuild the 43 aggregate tables from archived releases, using only local files."""
+"""Rebuild the 43 aggregate tables and the six-month comparison from archived releases, using only local files."""
 import argparse
 import json
 import shutil
@@ -77,7 +77,8 @@ def rebuild(paths, folder, jobs):
             raise ValueError('Overlapping output '+dest.name)
         shutil.copyfile(source, dest)
     run('city_quarters', output, output/'city-quarters.csv')
-    if len(list(output.glob('*.csv'))) != 43:
+    run('rolling', output/'monthly.csv', output/'six-month.csv')
+    if len(list(output.glob('*.csv'))) != 44:
         raise ValueError('Incomplete aggregate output')
     return output
 
@@ -87,7 +88,7 @@ if __name__ == '__main__':
     parser.add_argument('inputs', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--jobs', type=int, default=1, choices=(1, 2, 3, 4))
-    parser.add_argument('--check', type=Path, help='Compare after all 43 tables have been written')
+    parser.add_argument('--check', type=Path, help='Compare after all 44 tables have been written')
     args = parser.parse_args()
     results = rebuild(inputs(args.inputs), args.output, args.jobs)
     if args.check:

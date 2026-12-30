@@ -1,17 +1,21 @@
 Taza Research
 https://taza.ae/research/press/dubai-rents-2026/fr/
 
-À Dubaï, un automne record pour les nouveaux baux
+Après le creux du printemps, six mois records pour les nouveaux baux à Dubaï
 
-De septembre à novembre 2026, 70 717 nouveaux baux d’appartements ont pris effet à Dubaï, un record en huit automnes. Leur nombre a rebondi de 13,1 % sur un an, tandis que les renouvellements ont reculé de 11,2 %. Dans 401 des 790 groupes d’appartements comparables, le loyer médian des nouveaux baux est passé sous celui des renouvellements.
+Un été a suffi à Dubaï pour rattraper le retard du printemps 2026. De juin à novembre, le nombre de nouveaux baux d’appartements a progressé de 14,1 % sur un an. Pour les locataires qui s’apprêtent à renouveler leur bail en 2027, la surprise vient d’ailleurs. Dans bien des cas, le loyer d’un nouveau bail était inférieur à celui d’un renouvellement.
 
 30 décembre 2026
 
-De mars à mai 2026, Dubaï a enregistré 7 401 nouveaux baux d’appartements de moins qu’un an plus tôt. Fin août, la hausse de l’été avait presque exactement compensé ce recul.
+Dubaï a effacé en un été le recul du printemps. De mars à mai 2026, la ville a enregistré 7 401 nouveaux baux d’appartements de moins qu’un an plus tôt. De juin à août, elle en a compté 7 440 de plus.
 
-Taza Research a recensé 55 853 nouveaux baux d’appartements ayant pris effet de juin à août, soit 7 440 de plus que sur les mêmes trois mois de 2025. Septembre et octobre sont ensuite devenus les deux premiers mois de la série à franchir chacun le seuil de 25 000.
+Puis sont venus septembre et octobre. Pour la première fois depuis le début de la série en 2019, plus de 25 000 nouveaux baux ont pris effet en un seul mois. Et ce, deux mois de suite.
 
-De septembre à novembre, 70 717 nouveaux baux ont pris effet, soit une hausse de 13,1 % sur un an. Le précédent record automnal remontait à 2021, avec 65 289 nouveaux baux. À partir des registres du Dubai Land Department (https://data.dubai/en/l/468586) disponibles depuis 2019, Taza a comptabilisé à leur date de prise d’effet les contrats d’appartements et de studios répondant aux critères de l’étude.
+De juin à novembre, 126 570 nouveaux baux ont pris effet à Dubaï, soit une hausse de 14,1 % sur un an. Les renouvellements ont reculé de 7,3 % à 154 450. Malgré cette baisse, le nombre total de contrats a progressé de 1,3 % à 281 020. Pour ces six mois de l’année, les nouveaux baux comme l’ensemble des contrats ont atteint leur plus haut niveau depuis 2019.
+
+À partir des registres du Dubai Land Department (https://data.dubai/en/l/468586), Taza Research a comptabilisé les baux d’appartements et de studios à leur date de prise d’effet. Nous avons comparé les 90 périodes de six mois glissants comprises entre janvier 2019 et novembre 2026. Le précédent record s’établissait à 123 139 nouveaux baux de septembre 2021 à février 2022. Ces chiffres sont provisoires.
+
+Pour les seuls mois de septembre à novembre 2026, 70 717 nouveaux baux d’appartements ont pris effet à Dubaï, soit 13,1 % de plus qu’un an auparavant. Le précédent record d’automne remontait à 2021, avec 65 289 nouveaux baux.
 
 Les renouvellements ont reculé de 11,2 % à 78 531. Au total, 149 248 contrats ont pris effet cet automne, soit 1,1 % de moins qu’un an plus tôt. Ces chiffres sont provisoires. Entre le 1ᵉʳ et le 29 décembre, les révisions des données des deux années ont réduit l’écart de 9 741 à 1 699 contrats.
 
@@ -70,6 +74,14 @@ Un locataire hésite entre renouveler son bail pour 96 000 AED en 2027 et loue
 Plaçons-nous maintenant du côté du propriétaire. Supposons qu’il lui faille un mois pour trouver un locataire prêt à payer 96 000 AED par an. À ce tarif, un mois de vacance représente un manque à gagner de 8 000 AED. Sans frais supplémentaires de remise en location, le propriétaire percevrait 88 000 AED sur les douze mois suivants.
 
 Si le bail était renouvelé à 90 500 AED, le locataire dépenserait 2 500 AED de moins qu’en déménageant. Le propriétaire gagnerait 2 500 AED de plus qu’en attendant. Si un nouveau locataire pouvait emménager immédiatement à 96 000 AED, aucun loyer de renouvellement ne serait avantageux pour les deux parties à la fois.
+
+Les atouts de Dubaï à l’aube de 2027
+
+En mars, le cheikh Mohammed ben Rachid Al Maktoum déclarait que les Émirats arabes unis sortiraient plus forts de cette épreuve. À Dubaï, un indice de la reprise se cachait dans les chiffres d’avril. Sur les onze premiers mois de 2026, c’est en avril que le moins de nouveaux baux d’appartements ont pris effet. C’est aussi le mois où le plus de projets immobiliers ont été achevés.
+
+Sur les 30 projets achevés en avril, tous types de biens confondus, 19 ont totalisé 978 nouveaux baux d’appartements à l’automne. Même au creux de l’activité locative, Dubaï continuait à construire des logements.
+
+Pour qui s’installera à Dubaï en 2027, un appartement neuf pourrait devenir une première adresse dans la ville. Pour une famille qui vit à quelques rues de là, l’offre de location d’un appartement comparable pourrait convaincre son propriétaire d’accepter un loyer qui lui permette de rester chez elle.
 
 Comment l’écart de loyer a évolué dans les 790 groupes
 
@@ -198,6 +210,8 @@ Le budget 2027 (https://dmo.dof.gov.ae/en/news-and-publications/latest-press-rel
 Méthode de calcul
 
 Taza Research a analysé les contrats Ejari (https://data.dubai/en/l/468586) et les transactions immobilières (https://data.dubai/en/l/470061) du Dubai Land Department publiés sur Data Dubai le 29 décembre 2026. Les baux sont comptabilisés à leur date de prise d’effet et les ventes à leur date d’enregistrement. L’automne s’étend de septembre à novembre. La série couvre 95 mois complets, de janvier 2019 à novembre 2026.
+
+Nous avons additionné les chiffres de six mois consécutifs en décalant la période d’un mois à chaque étape. Pour les nouveaux baux, la période de juin à novembre 2026 arrive en tête dans l’échantillon principal et pour les seuls contrats de 365 ou 366 jours. Avant application des filtres de qualité, elle se classe troisième. Exclure les studios ou ne retenir que les baux au nom d’un particulier change aussi la période qui arrive en tête. Si l’on compare uniquement les mois de juin à novembre de chaque année, 2026 arrive en tête dans les cinq cas. Le graphique présente ces six mois pour les huit années. Le fichier CSV associé couvre les 90 périodes.
 
 Le décompte porte sur les appartements et studios à usage d’habitation enregistrés comme une seule unité ou dont le nombre d’unités n’est pas renseigné. Nous retenons les biens d’au moins 18 mètres carrés, pour un loyer annuel de 8 000 à 3 millions d’AED et de 15 à 700 AED par pied carré. Chaque identifiant de contrat compte une fois. Les deux mois records arrivent aussi en tête avant les contrôles portant sur les loyers, les superficies et les doublons. Le record automnal concerne cet échantillon.
 

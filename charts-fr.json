@@ -1,5 +1,25 @@
 [
   {
+    "id": "six-month",
+    "title": "Baux d’appartements à Dubaï de juin à novembre de chaque année, de 2019 à 2026",
+    "caption": "De juin à novembre 2026, le nombre de nouveaux baux d’appartements à Dubaï a augmenté de 14,1 % sur un an à 126 570. Les renouvellements ont reculé de 7,3 % à 154 450. Le total a progressé de 1,3 % à 281 020 contrats.",
+    "credit": "Taza Research, d’après les données du Dubai Land Department",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "fr",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/fr/#chart-six-month",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/six-month-fr.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/six-month.csv",
+    "file": "graphics/six-month-fr.png",
+    "table": "data/six-month.csv"
+  },
+  {
     "id": "seasons",
     "title": "Le recul du printemps et le rebond de l’été",
     "caption": "Par rapport aux mêmes mois de 2025, Dubaï a enregistré 7 401 nouveaux baux d’appartements de moins de mars à mai 2026, puis 7 440 de plus de juin à août et 8 203 de plus de septembre à novembre.",

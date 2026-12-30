@@ -1,14 +1,24 @@
-# New apartment leases in Dubai rebound to an eight-year autumn high
+# Dubai’s rental comeback sets a six-month record for new leases
 
 **Taza Research** · 30 December 2026 · [Interactive edition](https://taza.ae/research/press/dubai-rents-2026/) · [Source tables](DATA.md)
 
-**Dubai recorded 70,717 new apartment leases from September to November 2026, up 13.1% year on year. Renewals fell 11.2%. In 401 of 790 groups of comparable flats, the rent gap swung in favour of new leases.**
+**From June to November 2026, Dubai recorded 126,570 new apartment leases, up 14.1% year on year. For tenants heading into 2027, the surprise was how often a new lease cost less than a renewal.**
 
-Dubai recorded 7,401 fewer new apartment leases from March to May 2026 than a year earlier. By the end of August, it had made up almost exactly that number.
+It took Dubai one summer to make up the ground it lost in spring. From March to May 2026, the city recorded 7,401 fewer new apartment leases than a year earlier. From June to August, it recorded 7,440 more.
 
-Taza Research counted 55,853 new apartment leases beginning between June and August, up 7,440 on the same three months of 2025. September and October then became the first months in the series to top 25,000 each.
+Then came September and October. For the first time since the series began in 2019, more than 25,000 new leases began in a single month. It happened twice in a row.
 
-From September to November, 70,717 new leases began, up 13.1% year on year. The previous autumn high was 65,289 in 2021. Taza counted qualifying contracts for flats and studios by start date in [Dubai Land Department records](https://data.dubai/en/l/468586) going back to 2019.
+From June through November, 126,570 new leases began in Dubai, up 14.1% year on year. Renewals fell 7.3% to 154,450. Even with that decline, the total rose 1.3% to 281,020. Both new leases and the combined total reached their highest levels for those six months since 2019.
+
+![From June to November 2026, new apartment leases in Dubai rose 14.1% year on year to 126,570. Renewals fell 7.3% to 154,450. The combined total grew 1.3% to 281,020.](graphics/six-month-en.png)
+
+*From June to November 2026, new apartment leases in Dubai rose 14.1% year on year to 126,570. Renewals fell 7.3% to 154,450. The combined total grew 1.3% to 281,020.* [PNG](graphics/six-month-en.png) · [CSV](data/six-month.csv)
+
+The chart shows eight comparable June to November periods. The downloadable file also covers every other run of six complete months. [Rebuild the comparison](analysis/rolling.py)
+
+Taza Research counted apartment and studio leases by start date in [Dubai Land Department records](https://data.dubai/en/l/468586). We compared all 90 overlapping six-month periods from January 2019 to November 2026. The previous high for new leases was 123,139, from September 2021 to February 2022. The figures are provisional.
+
+From September to November, 70,717 new apartment leases began, up 13.1% year on year. The previous autumn high was 65,289 in 2021.
 
 Renewals fell 11.2% to 78,531. Including renewals, the autumn total was 149,248, down 1.1%. The figures are provisional. Between 1 and 29 December, revisions to both years narrowed the shortfall from 9,741 contracts to 1,699.
 
@@ -87,6 +97,14 @@ Consider a tenant weighing a renewal offer of AED 96,000 for 2027 against a simi
 Now take the owner’s side. Suppose it takes a month to find someone willing to pay AED 96,000 a year. At that rate, a month without a tenant costs AED 8,000 in forgone rent. With no extra letting costs, the owner would earn AED 88,000 over the next twelve months.
 
 At a renewal price of AED 90,500, the tenant would spend AED 2,500 less than by moving. The owner would earn AED 2,500 more than by waiting. If a new tenant could move in immediately at AED 96,000, there would be no price that left both sides better off.
+
+## What Dubai takes into 2027
+
+In March, Sheikh Mohammed bin Rashid Al Maktoum spoke of the UAE coming back stronger. In Dubai, one clue to the recovery was hiding in April’s figures. April was the quietest month for new apartment leases in the first 11 months of 2026. It was also the busiest for project completions.
+
+Of the 30 projects completed that April across all property types, 19 accounted for 978 new apartment leases in the autumn. Even in the quietest month for leasing, Dubai kept making room.
+
+In 2027, a new flat could give someone their first address in Dubai. For a family a few streets away, a competitive offer on that very flat could help them negotiate a rent that lets them stay in the home they love.
 
 ## How the rent comparison changed in 790 groups
 
@@ -261,6 +279,8 @@ Dubai’s [2027 budget](https://dmo.dof.gov.ae/en/news-and-publications/latest-p
 ## How we counted
 
 Taza Research analysed [Ejari contracts](https://data.dubai/en/l/468586) and [property transactions](https://data.dubai/en/l/470061) from the Dubai Land Department in the 29 December 2026 release on Data Dubai. We counted leases by start date and sales by registration date. Autumn means September through November. The 95 complete months run from January 2019 through November 2026.
+
+We added six consecutive months at a time, moving forward one month at each step. June to November 2026 ranked first for new leases in the main sample and for contracts lasting 365 or 366 days. It ranked third before the quality filters. Excluding studios or counting only individual tenants also changed the leader. Among June to November periods alone, 2026 ranked first in all five comparisons. The chart shows those eight seasonal comparisons. Its CSV includes all 90 periods.
 
 Counts cover residential flats and studios recorded as a single unit or with the unit count blank. We require at least 18 square metres, an annual rent of AED 8,000 to 3 million and AED 15 to 700 per square foot per year. Each contract ID counts once. The two peak months also lead before the rent, size and duplicate checks. The autumn record applies to this sample.
 

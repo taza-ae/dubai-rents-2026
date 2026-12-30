@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 message: "Cite the study and acknowledge the data providers listed in DATA.md."
 type: dataset
-title: "Dubai apartment leases in 2026 and the cost of moving"
-abstract: "Dubai recorded 70,717 new apartment leases in September to November 2026, up 13.1% year on year and the highest autumn count in the series beginning in 2019. Renewals fell 11.2%, leaving the combined count down 1.1% in the 29 December register. Across 790 comparable project and bedroom groups, median annual rents on new contracts were lower than on renewals in 485 groups, up from 72 one year earlier."
+title: "Dubai’s rental comeback sets a six-month record for new leases"
+abstract: "Dubai recorded 126,570 new apartment leases from June through November 2026, up 14.1% year on year. This was the highest count in 90 rolling six-month periods in the screened series. Renewals fell 7.3% to 154,450. The combined total rose 1.3% to 281,020. All figures are provisional."
 authors:
   - name: "Taza Research"
     website: "https://taza.ae/research/"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-30"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25798623"
+    description: "Concept DOI for all versions"
 repository: "https://github.com/taza-ae/dubai-rents-2026"
 url: "https://taza.ae/research/press/dubai-rents-2026/"
 license: CC-BY-4.0

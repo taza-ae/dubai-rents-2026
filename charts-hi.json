@@ -1,5 +1,25 @@
 [
   {
+    "id": "six-month",
+    "title": "दुबई में फ्लैटों के किराया अनुबंध, हर साल जून से नवंबर तक, 2019 से 2026",
+    "caption": "दुबई में जून से नवंबर 2026 के बीच फ्लैटों के नए किराया अनुबंधों की संख्या सालाना आधार पर 14.1% बढ़कर 126,570 हो गई। नवीनीकरण की संख्या 7.3% घटकर 154,450 रही। कुल अनुबंधों की संख्या 1.3% बढ़कर 281,020 हो गई।",
+    "credit": "दुबई भूमि विभाग के आंकड़ों पर आधारित Taza Research का विश्लेषण",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "hi",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/hi/#chart-six-month",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/six-month-hi.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/six-month.csv",
+    "file": "graphics/six-month-hi.png",
+    "table": "data/six-month.csv"
+  },
+  {
     "id": "seasons",
     "title": "मार्च–मई में गिरावट, जून–अगस्त में भरपाई",
     "caption": "दुबई में मार्च से मई 2026 के बीच फ्लैटों के नए किराया अनुबंधों की संख्या 2025 के इन्हीं महीनों से 7,401 कम थी। सालाना आधार पर जून से अगस्त के बीच 7,440 और सितंबर से नवंबर के बीच 8,203 ज्यादा नए अनुबंध हुए।",

@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT/'analysis'))
 from chart_tables import build_chart_tables
 from negotiation import scenarios
 from compare_release import compare
+from rolling import rolling
 
 
 def require(test, message):
@@ -87,7 +88,7 @@ def check():
     require(float(one['pooled_gap_aed'])==2000 and float(one['fixed_gap_aed'])==-3500, 'Project mix')
     for language in ('en', 'ar', 'ru', 'de', 'fr', 'hi'):
         graphics = json.loads(file('charts-'+language+'.json').read_text(encoding='utf-8'))
-        require(len(set(v['id'] for v in graphics)) == len(graphics) == 14, 'Chart count')
+        require(len(set(v['id'] for v in graphics)) == len(graphics) == 15, 'Chart count')
         captions = file('captions-'+language+'.txt').read_text(encoding='utf-8')
         for item in graphics:
             require(item['language'] == language, 'Edition')
@@ -99,12 +100,16 @@ def check():
             require(file(item['table']).is_file(), item['table'])
     with tempfile.TemporaryDirectory() as directory:
         dest = Path(directory)
+        windows = rolling(file('data/monthly.csv'), dest/'six-month.csv')
+        compare(dest/'six-month.csv', file('data/six-month.csv'))
+        require(len(windows) == 90 and windows[-1]['new'] == 126570, 'Rolling series')
+        require(windows[-1]['new'] > max(w['new'] for w in windows[:-1]), 'Rolling high')
         plots = build_chart_tables(rows, dest)
         require(len(plots) == 6, 'Derived plot count')
         for p in plots:
             compare(p, file('graphics/'+p.name))
         compare(scenarios(dest), file('renewal-example.csv'))
-    print('Verified autumn totals, revisions, moving costs, project weights, 84 charts in six editions, six plot tables and 99 example rows.')
+    print('Verified autumn totals, revisions, moving costs, project weights, 90 charts in six editions, 90 six-month windows, six plot tables and 99 example rows.')
 
 
 if __name__ == '__main__':

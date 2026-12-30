@@ -1,5 +1,25 @@
 [
   {
+    "id": "six-month",
+    "title": "Аренда квартир в Дубае с июня по ноябрь каждого года с 2019 по 2026 год",
+    "caption": "С июня по ноябрь 2026 года в Дубае вступили в силу 126 570 новых договоров аренды квартир, на 14,1% больше год к году. Число продлений сократилось на 7,3%, до 154 450. Всего договоров стало на 1,3% больше, их было 281 020.",
+    "credit": "Taza Research по данным Земельного департамента Дубая",
+    "source_urls": [
+      "https://data.dubai/en/l/468586"
+    ],
+    "language": "ru",
+    "published": "2026-12-30",
+    "publisher": "Taza Research",
+    "width": 2400,
+    "height": 1350,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://taza.ae/research/press/dubai-rents-2026/ru/#chart-six-month",
+    "image": "https://taza.ae/research/press/dubai-rents-2026/six-month-ru.png",
+    "download_csv": "https://taza.ae/research/press/dubai-rents-2026/six-month.csv",
+    "file": "graphics/six-month-ru.png",
+    "table": "data/six-month.csv"
+  },
+  {
     "id": "seasons",
     "title": "Весенний спад и летнее восстановление",
     "caption": "По сравнению с теми же месяцами 2025 года в Дубае с марта по май 2026-го новых договоров аренды квартир было на 7 401 меньше, с июня по август — на 7 440 больше, с сентября по ноябрь — на 8 203 больше.",

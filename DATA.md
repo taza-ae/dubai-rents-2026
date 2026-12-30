@@ -4,12 +4,21 @@ Taza Research · Dubai · 30 December 2026
 
 [Study](STUDY.md) · [Machine-readable catalogue](catalogue.json) · [Reproduction instructions](analysis/README.md) · [Licence](LICENSE.md)
 
+## Six-month comparison
+
+[Download the 90 windows](data/six-month.csv) · [Monthly source](data/monthly.csv) · [Calculation](analysis/rolling.py)
+
+The additional file is derived from the 43-table base release. The start and end months are inclusive. Each numeric column sums the same field in six consecutive rows of monthly.csv. The three main measures count qualifying new leases, renewals and both combined. The four alternative columns report new rows before filtering, qualifying new leases of 365 or 366 days, new leases naming individuals, and new leases excluding studios. These alternatives overlap.
+
+The 90 overlapping windows cover the 95 complete months from January 2019 through November 2026. Each contract is counted by start date. Adjacent windows share five months. The record holds for qualifying new leases and for the subset lasting 365 or 366 days. The earlier peak remains higher when studios are excluded, when the sample is restricted to individuals or when raw rows are counted before screening. The register was extracted on 29 December and late registrations can change the ranking.
+
 ## Finding a table
 
 Rows refer to aggregate observations. The same contracts appear in multiple summaries and sensitivity checks. Do not add the row counts across files to estimate the number of leases. Missing values are blank. Percentages are expressed in percentage units. Annual rents and amounts are in AED unless stated otherwise.
 
 | File | Rows | Contents | Rebuild with |
 |:--|--:|:--|:--|
+| [six-month](data/six-month.csv) | 90 | Rolling periods from monthly totals | [rolling](analysis/rolling.py) |
 | [monthly](data/monthly.csv) | 95 | 95 months of new and renewed leases | [reproduce](analysis/reproduce.py) |
 | [autumn](data/autumn.csv) | 8 | September to November counts in eight years | [reproduce](analysis/reproduce.py) |
 | [segments](data/segments.csv) | 8 | Studio, tenant, geography and duration checks | [reproduce](analysis/reproduce.py) |
