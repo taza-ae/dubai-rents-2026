@@ -1,10 +1,36 @@
-# Dubai’s rental comeback sets a six-month record for new leases
+# Dubai heads into 2027 with a record rebound in new apartment leases
 
-**Taza Research** · Dubai, United Arab Emirates · 30 December 2026 · v1.1.0
+**Taza Research** · Dubai, United Arab Emirates · 30 December 2026 · v1.2.0
 
-Dubai began the spring with a shortfall. From March to May, 7,401 fewer new apartment leases started than a year earlier. Over the next three months, Dubai gained 7,440. By November the city had recorded **126,570 new leases in six months**, the highest count in the series since 2019.
+**It took Dubai one summer to make up the ground it lost in spring. Then came its busiest autumn in eight years, with 70,717 new apartment leases, up 13.1% year on year.**
 
 [Read the illustrated study](STUDY.md) · [Explore the numbers on Taza](https://taza.ae/research/press/dubai-rents-2026/) · [Download the six-language press kit](https://taza.ae/research/press/dubai-rents-2026/taza-dubai-2026.zip)
+
+In September, Dubai set a monthly record for new apartment leases. In October, the city broke its own record.
+
+Dubai recorded 70,717 new apartment leases from September to November 2026, up 13.1% year on year. The increase of 33,089 from spring to autumn was the largest in eight years of records. Renewals fell 11.2% year on year, taking the autumn total down 1.1% to 149,248. The figures are provisional.
+
+![Spring, summer and autumn changes in new apartment leases](graphics/seasons-en.png)
+
+<details>
+<summary>Compare spring and autumn in all eight years</summary>
+
+| Year | March to May | September to November | Increase in new leases |
+|:--|--:|--:|--:|
+| 2019 | 37,658 | 41,655 | +3,997 |
+| 2020 | 28,526 | 52,037 | +23,511 |
+| 2021 | 49,462 | 65,289 | +15,827 |
+| 2022 | 49,685 | 56,304 | +6,619 |
+| 2023 | 45,074 | 55,815 | +10,741 |
+| 2024 | 43,235 | 55,422 | +12,187 |
+| 2025 | 45,029 | 62,514 | +17,485 |
+| 2026 | 37,628 | 70,717 | +33,089 |
+
+Each year compares new apartment leases starting in September through November with those starting in March through May. The increase is measured in contracts. Seasonal patterns and a low spring base affect the comparison. The autumn count was 13.1% above autumn 2025. New leases include moves within Dubai. [Seasonal counts](data/seasons.csv) · [Monthly data](data/monthly.csv)
+
+</details>
+
+## The six months that set a record
 
 ![Dubai recorded 126,570 new apartment leases from June through November 2026.](graphics/six-month-en.png)
 
@@ -109,9 +135,34 @@ In March, Sheikh Mohammed bin Rashid Al Maktoum spoke of the UAE coming back str
 
 Of the 30 projects completed that April across all property types, 19 accounted for 978 new apartment leases in the autumn. Even in the quietest month for leasing, Dubai kept making room.
 
-In 2027, a new flat could give someone their first address in Dubai. For a family a few streets away, a competitive offer on that very flat could help them negotiate a rent that lets them stay in the home they love.
+### The view from Taza Research
+
+After a spring as quiet as this one, Dubai came within 171 contracts of its best January to November on record. In those eleven months, 200,893 new apartment leases began in the city, up 6.6% on a year earlier. The record of 201,064 dates to 2021.
+
+We believe Dubai is well placed for another year of strong growth in new apartment leases in 2027. Dubai had already made up the spring shortfall by the end of summer. Then came its busiest autumn in eight years of records. New leases rose year on year for six months running, even as growth eased to 3.6% in November.
+
+A flat completed this year could be someone’s first home in Dubai in 2027. For a family a few streets away, the rent on that same flat could be the figure that persuades their landlord to offer a better deal.
+
+> **Dubai is at its strongest when it gives people a reason to come and a reason to stay.**
 
 [Cabinet remarks, 29 March](https://www.mediaoffice.ae/en/news/2026/march/29-03/mohammed-bin-rashid-chairs-uae-cabinet) · [Monthly completions](data/completed-projects.csv) · [Autumn lease matches](data/project-timing.csv)
+
+### What followed each autumn?
+
+In all six comparisons, new leases moved in the same direction year on year in autumn and in the first quarter that followed. After the three autumn increases, growth in the following first quarter ranged from 0.1% to 33.0%. Six observations give us little basis for predicting the pace of growth in 2027.
+
+New apartment leases, change from the same months a year earlier. Each row pairs September to November with January to March of the following year.
+
+Autumn | Sep–Nov | Next year | Jan–Mar
+:-- | --: | :-- | --:
+2020 | +24.9% | 2021 | +33.0%
+2021 | +25.5% | 2022 | +0.1%
+2022 | −13.8% | 2023 | −9.8%
+2023 | −0.9% | 2024 | −0.7%
+2024 | −0.7% | 2025 | −3.7%
+2025 | +12.8% | 2026 | +3.2%
+
+[Monthly source data](data/monthly.csv)
 
 ## Use the material
 
@@ -137,10 +188,18 @@ For independent replication from the underlying archives, see [Rebuild all 44 ta
 
 ## Version and citation
 
-Version 1.1.0 adds the six-month comparison, its source code and six translated graphics. The [two-page briefing](taza-dubai-2026-briefing-en.pdf) now opens with the six-month record. The 43 underlying tables are unchanged. The permanent identifier [doi.org/10.5281/zenodo.25798623](https://doi.org/10.5281/zenodo.25798623) groups the editions. Use the [versioned release](https://github.com/taza-ae/dubai-rents-2026/releases/tag/v1.1.0) for these files.
+Version 1.2.0 brings all six editions, the [two-page briefing](taza-dubai-2026-briefing-en.pdf), the seasonal comparisons and the editorial outlook into line with the website. The underlying observations are unchanged. The permanent identifier [doi.org/10.5281/zenodo.25798623](https://doi.org/10.5281/zenodo.25798623) groups the editions. Use the [versioned release](https://github.com/taza-ae/dubai-rents-2026/releases/tag/v1.2.0) for these files.
 
 ## Credit and corrections
 
 Credit the housing analysis to **Taza Research, using Dubai Land Department data**. For multi-source graphics use the individual [chart credits](captions-en.txt). Link to the [study](https://taza.ae/research/press/dubai-rents-2026/) and mark any changes. The [reuse notice](LICENSE.md) covers the distinction between CC BY 4.0 material, MIT code and third-party sources.
 
 For corrections, contact [Taza Research](mailto:info@taza.ae) with the file, row or chart and the figure in question.
+
+---
+
+Taza Research is a free, open-source project exploring how Dubai is changing, one building and one neighbourhood at a time. Explore the map, check our calculations or build on our work.
+
+[Dubai map](https://taza.ae/) · [Study on GitHub](https://github.com/taza-ae/dubai-rents-2026) · [Rental yields](https://github.com/taza-ae/dubai-net-rental-yields) · [All repositories](https://github.com/taza-ae) · [Zenodo archive](https://doi.org/10.5281/zenodo.25798623)
+
+**Made with ♥ in Dubai**

@@ -77,6 +77,21 @@ def check():
     require(sum(int(x['all']) for x in m[-11:])==494736, 'January to November total')
     require([int(x['new']) for x in rows('autumn')[-2:]]==[62514,70717], 'New leases')
     require([int(x['renewals']) for x in rows('autumn')[-2:]]==[88433,78531], 'Renewals')
+    starts = {x['month']: int(x['new']) for x in m}
+    def period(year, first, last):
+        return sum(starts[f'{year}-{i:02d}'] for i in range(first, last + 1))
+    gains = [period(y, 9, 11) - period(y, 3, 5) for y in range(2019, 2027)]
+    require(gains == [3997, 23511, 15827, 6619, 10741, 12187, 17485, 33089], 'Autumn gains')
+    require(period(2026, 1, 11) == 200893 and period(2021, 1, 11) == 201064, 'Eleven months')
+    pairs = []
+    for y in range(2020, 2026):
+        autumn = period(y, 9, 11) / period(y - 1, 9, 11) - 1
+        quarter = period(y + 1, 1, 3) / period(y, 1, 3) - 1
+        pairs.append((round(100 * autumn, 1), round(100 * quarter, 1)))
+    require(pairs == [(24.9, 33.0), (25.5, 0.1), (-13.8, -9.8), (-0.9, -0.7), (-0.7, -3.7), (12.8, 3.2)], 'Six quarterly comparisons')
+    areas = rows('districts-100')
+    changes = sorted(int(x['net']) for x in areas)
+    require(len(areas) == 77 and sum(n > 0 for n in changes) == 47 and sum(changes[-4:]) == 4270, 'Areas')
     revisions = rows('revisions-public')
     require(len(revisions) == 6, 'Six DLD snapshots')
     for r, v in zip(revisions, rows('vintage-autumn')):
