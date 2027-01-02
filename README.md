@@ -192,7 +192,7 @@ Version 1.2.0 brings all six editions, the [two-page briefing](taza-dubai-2026-b
 
 ## Credit and corrections
 
-Credit the housing analysis to **Taza Research, using Dubai Land Department data**. For multi-source graphics use the individual [chart credits](captions-en.txt). Link to the [study](https://taza.ae/research/press/dubai-rents-2026/) and mark any changes. The [reuse notice](LICENSE.md) covers the distinction between CC BY 4.0 material, MIT code and third-party sources.
+Credit the housing analysis to **[Taza Research (taza.ae)](https://taza.ae/research/press/dubai-rents-2026/), using Dubai Land Department data**. For multi-source graphics use the individual [chart credits](captions-en.txt). Link to the [study](https://taza.ae/research/press/dubai-rents-2026/) and mark any changes. The [reuse notice](LICENSE.md) covers the distinction between CC BY 4.0 material, MIT code and third-party sources.
 
 For corrections, contact [Taza Research](mailto:info@taza.ae) with the file, row or chart and the figure in question.
 
